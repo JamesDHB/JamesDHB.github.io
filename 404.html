@@ -11,7 +11,15 @@
 <link rel="apple-touch-icon" href="/apple-touch-icon.png">
 <meta name="color-scheme" content="dark only">
 <meta name="theme-color" content="#050505">
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght,SOFT@0,9..144,400..600,100;1,9..144,400,100&amp;family=Inter:wght@400;600;700&amp;display=swap">
+<link rel="preload" as="font" type="font/woff2" href="/fonts/fraunces.woff2" crossorigin>
+<link rel="preload" as="font" type="font/woff2" href="/fonts/inter.woff2" crossorigin>
+<style>
+@font-face{font-family:"Fraunces";font-style:italic;font-weight:400;font-display:swap;src:url(/fonts/fraunces-italic.woff2) format("woff2")}
+@font-face{font-family:"Fraunces";font-style:normal;font-weight:400 600;font-display:swap;src:url(/fonts/fraunces.woff2) format("woff2")}
+@font-face{font-family:"Inter";font-style:normal;font-weight:400;font-display:swap;src:url(/fonts/inter.woff2) format("woff2")}
+@font-face{font-family:"Inter";font-style:normal;font-weight:600;font-display:swap;src:url(/fonts/inter.woff2) format("woff2")}
+@font-face{font-family:"Inter";font-style:normal;font-weight:700;font-display:swap;src:url(/fonts/inter.woff2) format("woff2")}
+</style>
 <style>
 /* The page people land on when a link is wrong. Same colours, type and bee as the main site, one clear way back. */
 :root{
