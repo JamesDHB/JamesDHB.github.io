@@ -1,0 +1,286 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Page not found | Digital Honeybee</title>
+<meta name="description" content="This page could not be found.">
+<meta name="robots" content="noindex">
+<link rel="icon" href="/favicon.ico" sizes="32x32">
+<link rel="icon" type="image/png" sizes="192x192" href="/icon-192.png">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<meta name="color-scheme" content="dark only">
+<meta name="theme-color" content="#050505">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght,SOFT@0,9..144,400..600,100;1,9..144,400,100&amp;family=Inter:wght@400;600;700&amp;display=swap">
+<style>
+/* The page people land on when a link is wrong. Same colours, type and bee as the main site, one clear way back. */
+:root{
+  --black:#050505; --tile:#19150F; --line:#3A322A; --cream:#F6EEDC; --mute:#A39C90; --honey:#F2B32B;
+  --serif:"Fraunces",Georgia,"Times New Roman",serif; --sans:"Inter",system-ui,-apple-system,"Segoe UI",sans-serif;
+  color-scheme:dark;
+}
+*{box-sizing:border-box}
+html,body{margin:0;min-height:100%}
+body{background:var(--black);color:var(--cream);font:400 16px/1.6 var(--sans);-webkit-font-smoothing:antialiased;overflow-x:hidden;min-height:100vh;min-height:100dvh;display:flex;flex-direction:column}
+a{color:inherit;text-decoration:none}
+p{margin:0}
+:focus-visible{outline:3px solid var(--cream);outline-offset:3px}
+.in{width:100%;max-width:1320px;margin:0 auto;padding-left:max(20px,env(safe-area-inset-left,0px));padding-right:max(20px,env(safe-area-inset-right,0px))}
+.skip{position:absolute;left:12px;top:-80px;z-index:200;background:var(--honey);color:var(--black);padding:15px 18px;border-radius:99px;font:600 14px/1 var(--sans)}
+.skip:focus{top:12px}
+.nav .in{display:flex;align-items:center;height:72px}
+.logo{display:flex;align-items:center;gap:10px;min-height:44px;font:600 20px/1 var(--serif);font-variation-settings:"SOFT" 100;letter-spacing:-.02em;white-space:nowrap}
+.logo img{width:36px;height:36px;object-fit:contain}
+
+.lost{flex:1;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.05fr);align-items:center;gap:clamp(24px,5vw,80px);padding-block:clamp(24px,5vh,64px) clamp(40px,8vh,96px)}
+.words{max-width:560px}
+.eyebrow{display:inline-flex;align-items:center;gap:10px;font:700 12px/1 var(--sans);letter-spacing:.18em;text-transform:uppercase;color:var(--honey)}
+.eyebrow::before{content:"";width:11px;height:12px;background:currentColor;clip-path:polygon(50% 0,100% 25%,100% 75%,50% 100%,0 75%,0 25%)}
+h1{margin:18px 0 0;font-family:var(--serif);font-weight:600;font-variation-settings:"SOFT" 100,"opsz" 144;letter-spacing:-.025em;text-wrap:balance;font-size:clamp(44px,6.2vw,92px);line-height:.94}
+h1 em{font-weight:400;color:var(--honey)}
+.l{margin-top:22px;color:var(--mute);font-size:18px;max-width:40ch}
+.go{display:flex;flex-wrap:wrap;gap:12px;margin-top:32px}
+.btn{display:inline-flex;align-items:center;justify-content:center;height:48px;padding:0 22px;border-radius:99px;font:600 16px/1 var(--sans);background:var(--honey);color:var(--black);transition:filter .18s ease,transform .28s cubic-bezier(.2,.8,.2,1)}
+.btn:hover{filter:brightness(1.07)}
+.btn:active{transform:scale(.97)}
+.btn.ghost{background:none;color:var(--cream);box-shadow:inset 0 0 0 1.5px var(--line)}
+.btn.ghost:hover{filter:none;box-shadow:inset 0 0 0 1.5px var(--cream)}
+
+/* the bee stands in front of one large honeycomb cell */
+.art{position:relative;justify-self:center;width:min(100%,560px);aspect-ratio:1/1.04;display:grid;place-items:end center}
+.art::before{content:"";position:absolute;inset:4% 7% 9%;background:var(--tile);clip-path:polygon(50% 0,100% 25%,100% 75%,50% 100%,0 75%,0 25%)}
+.art::after{content:"";position:absolute;left:18%;right:18%;bottom:5.5%;height:7%;border-radius:50%;background:radial-gradient(closest-side,rgba(0,0,0,.75),rgba(0,0,0,0));z-index:1}
+.art img{position:relative;z-index:2;width:86%;height:auto;margin-bottom:6%;filter:drop-shadow(0 18px 22px rgba(0,0,0,.45))}
+.clipcv{opacity:0;pointer-events:none;transition:opacity .2s linear}
+.clipcv.on{opacity:1;transition:opacity .12s linear}
+.clipcv.clipabs{position:absolute;max-width:none}
+.clipcv.cliproom,.clipcv.cliproom.on{position:absolute;max-width:none;transition:opacity .16s linear}
+img.clipoff{opacity:0}
+
+@media (max-width:860px){
+  .nav .in{height:60px}
+  .lost{grid-template-columns:1fr;gap:8px;align-content:center;padding-block:8px 40px}
+  .art{order:-1;width:min(78vw,340px)}
+  .words{max-width:none}
+  h1{font-size:clamp(40px,11.5vw,60px)}
+  .l{font-size:17px}
+  .go .btn{flex:1 1 220px}
+}
+@media (max-width:860px) and (max-height:720px){
+  .art{width:min(56vw,230px)}
+  .lost{padding-block:0 28px}
+  h1{margin-top:12px}
+  .l{margin-top:14px}
+  .go{margin-top:20px}
+}
+@media (prefers-reduced-motion:reduce){.btn{transition:none}}
+</style>
+</head>
+<body>
+<a class="skip" href="#main">Skip to the page</a>
+<header class="nav">
+  <div class="in"><a class="logo" href="/" aria-label="Digital Honeybee, back to the homepage"><img src="/img/u-honey.webp" alt="" width="640" height="600">digital honeybee</a></div>
+</header>
+<main class="lost in" id="main">
+  <div class="words">
+    <p class="eyebrow">Page not found</p>
+    <h1>This page has <em>gone missing.</em></h1>
+    <p class="l">The link may be out of date, or the page may have moved. The rest of the site is right where you left it.</p>
+    <div class="go"><a class="btn" href="/">Back to the homepage</a><a class="btn ghost" href="/#check">Get your free site check</a></div>
+  </div>
+  <div class="art"><img src="/img/u-worried.webp" alt="A worried clay bee checking its laptop" width="700" height="602" data-clip="worried" data-room="0.02,0.03,0.01,0.01"></div>
+</main>
+<script>
+/* The bee does its job. Each clip is one small video with the bee in its top half and the bee's outline in its bottom half.
+   The halves are joined on a canvas, so the bee has no background, and the canvas sits exactly over the still picture.
+   A bee performs once and hands back to the still. Reduced motion, data saver and slow connections keep the stills. */
+(function(){
+  var RM=matchMedia('(prefers-reduced-motion: reduce)').matches,cn=navigator.connection||{};
+  if(RM||cn.saveData||/2g/.test(cn.effectiveType||''))return;
+  var stills=[].slice.call(document.querySelectorAll('img[data-clip]'));
+  var fine=matchMedia('(hover:hover) and (pointer:fine)').matches;
+  var POP=/*POP*/{}/*POP*/; /* pop-out pictures that have a clip: file name -> [clip, fit, room] */
+  var glc,gl,uE,vids={},active=0,waiting=[];
+  document.documentElement.classList.add('clips');
+  function initGL(){
+    if(gl)return true;if(gl===false)return false;
+    try{
+      glc=document.createElement('canvas');glc.width=640;glc.height=600;
+      gl=glc.getContext('webgl',{premultipliedAlpha:true,alpha:true,antialias:false});if(!gl){gl=false;return false;}
+      var sh=function(t,s){var o=gl.createShader(t);gl.shaderSource(o,s);gl.compileShader(o);return o;},pr=gl.createProgram();
+      gl.attachShader(pr,sh(gl.VERTEX_SHADER,'attribute vec2 p;varying vec2 u;void main(){u=p*.5+.5;gl_Position=vec4(p,0.,1.);}'));
+      gl.attachShader(pr,sh(gl.FRAGMENT_SHADER,'precision mediump float;varying vec2 u;uniform sampler2D t;uniform float e;void main(){float y=u.y*(.5-2.*e)+e;vec3 c=texture2D(t,vec2(u.x,y+.5)).rgb;float a=texture2D(t,vec2(u.x,y)).r;gl_FragColor=vec4(min(c,vec3(a)),a);}'));
+      gl.linkProgram(pr);if(!gl.getProgramParameter(pr,gl.LINK_STATUS)){gl=false;return false;}
+      gl.useProgram(pr);uE=gl.getUniformLocation(pr,'e');
+      var b=gl.createBuffer();gl.bindBuffer(gl.ARRAY_BUFFER,b);gl.bufferData(gl.ARRAY_BUFFER,new Float32Array([-1,-1,1,-1,-1,1,1,1]),gl.STATIC_DRAW);
+      var l=gl.getAttribLocation(pr,'p');gl.enableVertexAttribArray(l);gl.vertexAttribPointer(l,2,gl.FLOAT,false,0,0);
+      gl.bindTexture(gl.TEXTURE_2D,gl.createTexture());
+      gl.texParameteri(gl.TEXTURE_2D,gl.TEXTURE_WRAP_S,gl.CLAMP_TO_EDGE);gl.texParameteri(gl.TEXTURE_2D,gl.TEXTURE_WRAP_T,gl.CLAMP_TO_EDGE);
+      gl.texParameteri(gl.TEXTURE_2D,gl.TEXTURE_MIN_FILTER,gl.LINEAR);gl.texParameteri(gl.TEXTURE_2D,gl.TEXTURE_MAG_FILTER,gl.LINEAR);
+      gl.pixelStorei(gl.UNPACK_FLIP_Y_WEBGL,true);gl.clearColor(0,0,0,0);
+      return true;
+    }catch(e){gl=false;return false;}
+  }
+  function draw(v,cv,fit){
+    var w=v.videoWidth,h=v.videoHeight/2;if(!w)return false;
+    if(glc.width!==w||glc.height!==h){glc.width=w;glc.height=h;}
+    gl.viewport(0,0,w,h);gl.uniform1f(uE,1/(h*2));
+    try{gl.texImage2D(gl.TEXTURE_2D,0,gl.RGBA,gl.RGBA,gl.UNSIGNED_BYTE,v);}catch(e){return false;}
+    gl.clear(gl.COLOR_BUFFER_BIT);gl.drawArrays(gl.TRIANGLE_STRIP,0,4);
+    var x=cv.getContext('2d');x.clearRect(0,0,cv.width,cv.height);
+    x.drawImage(glc,fit[0]*cv.width,fit[1]*cv.height,fit[2]*cv.width,fit[3]*cv.height);return true;
+  }
+  function video(name){
+    var v=vids[name];if(v)return v;
+    v=document.createElement('video');v.crossOrigin='anonymous';v.muted=true;v.defaultMuted=true;v.playsInline=true;v.setAttribute('muted','');v.setAttribute('playsinline','');v.preload='auto';
+    v.src='/img/'+name+'-a.mp4';try{v.load();}catch(e){}
+    vids[name]=v;return v;
+  }
+  function canvasFor(img,v){
+    if(img._cv)return img._cv;
+    var c=document.createElement('canvas'),w=v.videoWidth,h=v.videoHeight/2,f=img.getAttribute('data-fit');
+    img._fit=f?f.split(',').map(Number):[0,0,1,1];
+    var rm=img.getAttribute('data-room');
+    if(rm){ /* the clip's frame is bigger than the picture, so movement can leave the picture's box without being cut off */
+      img._room=rm.split(',').map(Number);c.width=w;c.height=h;c.className='clipcv cliproom';c.setAttribute('aria-hidden','true');
+      img.insertAdjacentElement('afterend',c);img._cv=c;roomPlace(img,c);return c;
+    }
+    c.width=w;c.height=f&&img.naturalWidth?Math.round(w*img.naturalHeight/img.naturalWidth):h;
+    c.className=(img.className?img.className+' ':'')+'clipcv';c.setAttribute('aria-hidden','true');
+    if(img.getAttribute('style'))c.setAttribute('style',img.getAttribute('style'));
+    if(!/(^|\s)s?bee(\s|$)/.test(img.className))c.classList.add('clipabs');  /* no shared placing class: place it over the picture by measuring */
+    img.insertAdjacentElement('afterend',c);img._cv=c;return c;
+  }
+  /* room = extra space left, top, right, bottom as fractions of the picture. The canvas is laid over the picture by measuring it,
+     and copies the picture's own movement (the hop on hover) so the two never drift apart. */
+  function roomPlace(img,cv){
+    var r=img._room,cs=getComputedStyle(img),W=parseFloat(cs.width)||img.offsetWidth,H=parseFloat(cs.height)||img.offsetHeight;
+    var abs=cs.position==='absolute'||cs.position==='fixed';
+    var L=abs&&cs.left!=='auto'?parseFloat(cs.left)+(parseFloat(cs.marginLeft)||0):img.offsetLeft,T=abs&&cs.top!=='auto'?parseFloat(cs.top)+(parseFloat(cs.marginTop)||0):img.offsetTop;
+    /* where the picture really sits inside its box, for the tiles whose box is a different shape from the picture */
+    var w=W,h=H,ox=0,oy=0,a=img.naturalWidth/img.naturalHeight;
+    if(a&&cs.objectFit==='contain'){w=Math.min(W,H*a);h=w/a;var op=(cs.objectPosition||'50% 50%').split(' ');
+      ox=(W-w)*(/%/.test(op[0])?parseFloat(op[0]):50)/100;oy=(H-h)*(/%/.test(op[1]||'')?parseFloat(op[1]):50)/100;}
+    cv.style.left=(L+ox-r[0]*w)+'px';cv.style.top=(T+oy-r[1]*h)+'px';cv.style.width=(w*(1+r[0]+r[2]))+'px';cv.style.height=(h*(1+r[1]+r[3]))+'px';
+    cv.style.transformOrigin=(r[0]*w+W/2-ox)+'px '+(r[1]*h+H/2-oy)+'px';
+    cv.style.transform=cs.transform;cv.style.filter=cs.filter;cv.style.zIndex=cs.zIndex;
+  }
+  function place(img,cv){cv.style.left=img.offsetLeft+'px';cv.style.top=img.offsetTop+'px';cv.style.width=img.offsetWidth+'px';cv.style.height=img.offsetHeight+'px';}
+  function inView(el){var r=el.getBoundingClientRect();return r.width>0&&r.bottom>0&&r.top<innerHeight&&r.right>0&&r.left<innerWidth;}
+  function pump(){while(waiting.length&&!active){var i=waiting.shift();if(!inView(i))continue;if(i===team)teamPlay();else if(i._seen)perform(i,true);}}
+  /* auto = started by the page (scrolling into view), so it waits its turn. A pointer, a key or a tap starts straight away. */
+  function perform(img,auto,takeover){
+    var v=video(img.getAttribute('data-clip'));
+    if(!inView(img)||!initGL())return;
+    if(v._busy){
+      /* the clip is in use. Hand it over if a pop-out has just opened on top of the bee using it,
+         or if that bee is no longer on screen and a person asked for this one. */
+      if(v._img&&v._img!==img&&(takeover||(!auto&&!inView(v._img))))v._finish();else return;
+    }
+    if(auto&&active){if(waiting.indexOf(img)<0)waiting.push(img);return;}
+    var cv=null,shown=false,done=false,dead=setTimeout(finish,9000);
+    v._busy=true;v._img=img;v._finish=finish;active++;
+    /* each performance keeps its own "done" flag, so a late callback from an earlier one can never stop a later one */
+    function finish(){
+      if(done)return;done=true;clearTimeout(dead);
+      img.classList.remove('clipoff');if(cv){cv.classList.remove('on');cv._until=performance.now()+400;}
+      active--;if(v._finish===finish){v._busy=false;v._img=null;try{v.pause();}catch(e){}}
+      setTimeout(pump,250);
+    }
+    function next(){if(v.requestVideoFrameCallback)v.requestVideoFrameCallback(tick);else requestAnimationFrame(tick);}
+    function tick(){
+      if(done)return;
+      if(!inView(img)){finish();return;}   /* scrolled away: stop quietly and free the turn */
+      if(v.readyState>=2&&v.videoWidth){
+        if(!cv)cv=canvasFor(img,v);
+        if(cv.classList.contains('clipabs'))place(img,cv);
+        if(img._room&&!cv._follow){cv._follow=true;(function follow(){if(done&&performance.now()>(cv._until||0)){cv._follow=false;return;}roomPlace(img,cv);requestAnimationFrame(follow);})();}
+        if(draw(v,cv,img._fit)&&!shown){shown=true;cv.classList.add('on');setTimeout(function(){if(!done)img.classList.add('clipoff');},130);}
+      }
+      if(v.ended){finish();return;}
+      next();
+    }
+    v.onended=function(){if(!done){if(cv)draw(v,cv,img._fit);finish();}};
+    v.onerror=finish;
+    try{if(v.readyState>0)v.currentTime=0;}catch(e){}
+    var p=v.play();if(p&&p.catch)p.catch(finish);
+    next();
+  }
+  function tileOf(img){return img.closest('.crew,.det,.hx,.svc,.ask,.hello')||img.parentElement;}
+  stills.forEach(function(img){
+    var t=tileOf(img),timer;
+    if(fine){
+      t.addEventListener('mouseenter',function(){timer=setTimeout(function(){perform(img);},120);});
+      t.addEventListener('mouseleave',function(){clearTimeout(timer);});
+    }
+    t.addEventListener('focusin',function(){perform(img);});
+    if(t.classList.contains('hx')){
+      t._was=t.classList.contains('on');
+      new MutationObserver(function(){var on=t.classList.contains('on');if(on&&!t._was)perform(img,true);t._was=on;}).observe(t,{attributes:true,attributeFilter:['class']});
+    }
+  });
+  /* the team picture is a whole scene, so it is an ordinary video laid over the still */
+  var team=document.querySelector('img[data-video]'),tv=null;
+  function teamPlay(){
+    if(!team||!inView(team))return;
+    if(active){if(waiting.indexOf(team)<0)waiting.push(team);return;}
+    if(!tv){
+      tv=document.createElement('video');tv.muted=true;tv.defaultMuted=true;tv.playsInline=true;tv.setAttribute('muted','');tv.setAttribute('playsinline','');tv.preload='auto';
+      tv.className='clipvid';tv.setAttribute('aria-hidden','true');tv.src='/img/'+team.getAttribute('data-video')+'.mp4';
+      var par=team.parentElement;if(getComputedStyle(par).position==='static')par.style.position='relative';
+      team.insertAdjacentElement('afterend',tv);
+      tv.addEventListener('playing',function(){tv.classList.add('on');});
+      /* the scene ends in a different pose from the one it starts in, so it holds its last picture and resets out of sight */
+      var free=function(){if(tv._busy){tv._busy=false;active--;setTimeout(pump,250);}};
+      var end=function(){tv.classList.remove('on');tv._held=false;free();};
+      tv.addEventListener('ended',function(){tv._held=true;free();});tv.addEventListener('error',end);tv._end=end;
+    }
+    if(tv._busy||tv._held)return;
+    place(team,tv);tv.style.borderRadius=getComputedStyle(team).borderRadius;
+    tv._busy=true;active++;try{if(tv.readyState>0)tv.currentTime=0;}catch(e){}
+    var p=tv.play();if(p&&p.catch)p.catch(tv._end);
+    setTimeout(function(){if(tv._busy&&tv.paused)tv._end();},9000);
+  }
+  if(team&&fine)team.parentElement.addEventListener('mouseenter',function(){setTimeout(teamPlay,120);});
+  if('IntersectionObserver' in window){
+    /* single bees perform when they scroll into view; on touch screens so do the swipe cards and the list rows */
+    var io=new IntersectionObserver(function(es){es.forEach(function(e){
+      var img=e.target,hx=img.closest('.hx');
+      if(e.isIntersecting&&e.intersectionRatio>=.8){
+        if(!img._seen){img._seen=true;
+          if(img===team)setTimeout(teamPlay,400);
+          else if(!hx||hx.classList.contains('on'))setTimeout(function(){perform(img,true);},350);}
+      }else if(!e.isIntersecting){img._seen=false;if(img===team&&tv&&(tv._busy||tv._held)){try{tv.pause();}catch(x){}tv._end();}}
+    });},{threshold:[0,.8]});
+    /* clips are fetched only when needed: on touch screens when the bee is about to come on screen,
+       on laptops when the pointer first enters that part of the page. Nobody downloads a clip they will not see. */
+    var pre=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){video(e.target.getAttribute('data-clip'));pre.unobserve(e.target);}});},{rootMargin:fine?'300px':'80px'});
+    var arm=function(){
+      stills.forEach(function(img){
+        var t=tileOf(img),tile=t.classList.contains('crew')||t.classList.contains('svc')||t.classList.contains('hx');
+        if(fine&&tile){
+          var sec=img.closest('section')||document.body;
+          if(!sec._warm){sec._warm=[];sec.addEventListener('mouseenter',function(){sec._warm.forEach(video);},{once:true});}
+          sec._warm.push(img.getAttribute('data-clip'));
+          if(!t.classList.contains('hx'))return;      /* on a laptop the tiles wait for the pointer */
+        }else pre.observe(img);
+        io.observe(img);
+      });
+      if(team)io.observe(team);
+    };
+    if(document.readyState==='complete')setTimeout(arm,500);else addEventListener('load',function(){setTimeout(arm,500);});
+  }
+  /* pop-outs: the bee performs once, larger, as its pop-out opens */
+  var art=document.getElementById('popArt');
+  if(art&&window.MutationObserver){
+    new MutationObserver(function(){
+      var img=art.querySelector('img');if(!img||img._bound)return;img._bound=true;
+      var m=/([\w-]+)\.webp/.exec(img.getAttribute('src')||''),e=m&&POP[m[1]];if(!e)return;
+      img.setAttribute('data-clip',e[0]);if(e[1])img.setAttribute('data-fit',e[1]);if(e[2])img.setAttribute('data-room',e[2]);
+      setTimeout(function(){if(img.isConnected)perform(img,false,true);},520);
+    }).observe(art,{childList:true});
+  }
+})();
+</script>
+</body>
+</html>

@@ -1,0 +1,1596 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Digital Honeybee | Website design studio in London</title>
+<meta name="robots" content="noindex">
+<link rel="canonical" href="https://digitalhoneybee.com/">
+<meta property="og:url" content="https://digitalhoneybee.com/">
+<meta property="og:image" content="https://digitalhoneybee.com/img/share.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Digital Honeybee. We design and build websites that stand out.">
+<meta name="twitter:image" content="https://digitalhoneybee.com/img/share.jpg">
+<link rel="icon" href="/favicon.ico" sizes="32x32">
+<link rel="icon" type="image/png" sizes="192x192" href="/icon-192.png">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<meta name="description" content="We design and build websites for businesses that have outgrown their current site. One small London team. Start with a free site check.">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Digital Honeybee">
+<meta property="og:locale" content="en_GB">
+<meta property="og:title" content="Digital Honeybee | Website design studio in London">
+<meta property="og:description" content="We design and build websites for businesses that have outgrown their current site. One small London team. Start with a free site check.">
+<meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Organization","name":"Digital Honeybee","url":"https://digitalhoneybee.com/","description":"We design and build websites for businesses that have outgrown their current site. One small London team. Start with a free site check.","areaServed":{"@type":"City","name":"London"},"knowsAbout":["Website design","Website builds"]}</script>
+<meta name="color-scheme" content="dark only">
+<meta name="theme-color" content="#050505">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght,SOFT@0,9..144,400..600,100;1,9..144,400,100&amp;family=Inter:wght@400;600;700&amp;display=swap">
+<style>
+/* Layout: black page, honey as the brand colour. Each bee owns one berry colour and that colour only ever appears with that bee.
+   Everything else (quotes, services, questions) sits on dark tiles so the colours stay special. Hexagons and honey drips carry the bee brand. */
+:root{
+  --black:#050505; --tile:#121010; --line:#231F1B; --cream:#F6EEDC; --mute:#A39C90;
+  --honey:#F2B32B;
+  --design:#FF7AA2; --check:#8A9BFF; --build:#8EEBC4; --care:#B784E8; --launch:#FFB98A; --ask:#F6EEDC;
+  --serif:"Fraunces",Georgia,"Times New Roman",serif; --sans:"Inter",system-ui,-apple-system,"Segoe UI",sans-serif;
+  --r:22px; --gap:14px;
+  color-scheme:dark;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scrollbar-gutter:stable}
+body{background:var(--black);color:var(--cream);font:400 16px/1.6 var(--sans);-webkit-font-smoothing:antialiased;overflow-x:hidden}
+body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);z-index:60;background:var(--black)}
+a{color:inherit;text-decoration:none}
+p{margin:0}
+h1,h2,h3{margin:0;font-family:var(--serif);font-weight:600;font-variation-settings:"SOFT" 100,"opsz" 144;letter-spacing:-.025em;text-wrap:balance}
+h1 em,h2 em,h3 em{font-weight:400}
+.in{max-width:1320px;margin:0 auto;padding-left:max(20px,env(safe-area-inset-left,0px));padding-right:max(20px,env(safe-area-inset-right,0px))}
+section{padding-block:64px}
+.eyebrow{display:inline-flex;align-items:center;gap:10px;font:700 12px/1 var(--sans);letter-spacing:.18em;text-transform:uppercase;color:var(--honey)}
+.eyebrow::before{content:"";width:11px;height:12px;background:currentColor;clip-path:polygon(50% 0,100% 25%,100% 75%,50% 100%,0 75%,0 25%)}
+.sh{display:flex;justify-content:space-between;align-items:flex-end;gap:24px;flex-wrap:wrap;margin-bottom:28px}
+.sh h2{font-size:clamp(36px,5vw,72px);line-height:.96;margin-top:14px;max-width:15ch}
+.sh h2 em{color:var(--honey)}
+.sh p{max-width:42ch;color:var(--mute);font-size:17px}
+.btn{display:inline-flex;align-items:center;gap:10px;border-radius:99px;padding:15px 24px;font:600 15px/1 var(--sans);background:var(--honey);color:var(--black);transition:transform .25s cubic-bezier(.2,.8,.2,1),box-shadow .25s;will-change:transform;border:0;cursor:pointer}
+.btn:hover{box-shadow:0 10px 30px -8px rgba(242,179,43,.6)}
+.btn.dark{background:var(--black);color:var(--honey)}
+.btn svg{width:16px;height:16px}
+
+/* tiles */
+.t{position:relative;border-radius:var(--r);overflow:hidden;min-width:0}
+.glass{background:radial-gradient(circle at 50% 26%,color-mix(in srgb,var(--c) 66%,#fff),var(--c) 55%,color-mix(in srgb,var(--c) 76%,#000))}
+.glass::after{content:"";position:absolute;inset:0;background:linear-gradient(155deg,rgba(255,255,255,.26),rgba(255,255,255,0) 40%);pointer-events:none;z-index:2}
+.dk{background:var(--tile);box-shadow:inset 0 0 0 1px var(--line)}
+.pill{position:absolute;left:16px;top:16px;z-index:4;font:700 11px/1 var(--sans);letter-spacing:.1em;text-transform:uppercase;background:var(--black);color:var(--cream);padding:8px 12px;border-radius:99px}
+
+/* bees: sized by body, not by picture, so every bee reads the same size. --s scales, --x is where the bee sits across its picture */
+.bee{position:absolute;bottom:0;left:50%;height:calc(var(--bh,74%) * var(--s,1));width:auto;max-width:none;transform:translateX(calc(var(--x,.5) * -100%));filter:drop-shadow(0 14px 14px rgba(0,0,0,.28));transition:transform .55s cubic-bezier(.34,1.56,.64,1);z-index:1}
+.b-design{--s:1.24;--x:.66}.b-check{--s:1;--x:.5}.b-build{--s:1.34;--x:.67}.b-care{--s:1;--x:.54}.b-launch{--s:1.36;--x:.68}.b-ask{--s:.9;--x:.5}
+.t:hover .bee{transform:translateX(calc(var(--x,.5) * -100%)) translateY(-4%) rotate(-3deg)}
+
+/* hover a crew tile to meet the bee */
+.crew .meet{position:absolute;inset:auto 12px 12px;z-index:5;background:rgba(5,5,5,.86);backdrop-filter:blur(8px);-webkit-backdrop-filter:blur(8px);border-radius:16px;padding:14px 16px;transform:translateY(calc(100% + 16px));transition:transform .45s cubic-bezier(.2,.8,.2,1)}
+.crew .meet b{display:block;font:600 19px/1.1 var(--serif);font-variation-settings:"SOFT" 100;color:var(--c)}
+.crew .meet span{display:block;font-size:13.5px;line-height:1.4;color:#D8D0C2;margin-top:4px}
+.crew:hover .meet,.crew:focus-visible .meet{transform:none}
+
+/* nav */
+.nav{position:sticky;top:env(safe-area-inset-top,0px);z-index:50;background:rgba(5,5,5,.82);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px)}
+.nav .in{display:flex;justify-content:space-between;align-items:center;height:72px}
+.logo{display:flex;align-items:center;gap:10px;font:600 21px/1 var(--serif);font-variation-settings:"SOFT" 100;letter-spacing:-.02em}
+.logo img{width:36px;height:36px;object-fit:contain;animation:buzz 3.2s ease-in-out infinite}
+@keyframes buzz{0%,100%{transform:translate(0,0) rotate(0)}25%{transform:translate(1px,-2px) rotate(-4deg)}75%{transform:translate(-1px,1px) rotate(3deg)}}
+.links{display:flex;gap:28px;align-items:center;font:500 15px/1 var(--sans)}
+.links a:not(.btn){color:var(--mute);transition:color .2s}
+.links a:not(.btn):hover{color:var(--cream)}
+.links .btn{padding:12px 18px;font-size:14px}
+
+/* hero */
+.hero{padding-top:12px;padding-bottom:0}
+.hgrid{display:grid;grid-template-columns:repeat(4,1fr);grid-template-rows:1.3fr 1fr;gap:var(--gap);height:min(calc(100svh - 150px),800px);min-height:580px}
+.hgrid .lead{grid-column:span 2;background:var(--honey);gap:16px!important;color:var(--black);padding:clamp(22px,3vw,40px);display:flex;flex-direction:column;justify-content:flex-end;gap:20px}
+.lead h1{font-size:clamp(34px,3.5vw,58px);line-height:.9;position:relative;padding-right:clamp(70px,9vw,130px)}
+.lead p{font-size:17px;max-width:38ch;color:#3A2A08;position:relative}
+.lead .row{display:flex;gap:18px;align-items:center;flex-wrap:wrap;position:relative}
+.lead .row small{font:600 13px/1.3 var(--sans);color:#3A2A08}
+.hello{position:absolute;right:clamp(16px,2.4vw,32px);top:clamp(16px,2.4vw,30px);display:flex;align-items:flex-end;gap:10px}
+.hello img{width:clamp(74px,8.5vw,120px);animation:hov 6s ease-in-out infinite}
+.hello span{background:var(--cream);border-radius:18px 18px 4px 18px;padding:10px 14px;font:500 15px/1.25 var(--serif);font-variation-settings:"SOFT" 100;box-shadow:0 5px 0 var(--black);margin-bottom:46px;white-space:nowrap}
+@keyframes hov{50%{transform:translateY(-10px) rotate(3deg)}}
+
+/* honey band ticker with a dripping top edge */
+.band{margin-top:40px;background:var(--honey);color:var(--black);position:relative}
+.band svg.top,.foot svg.top{position:absolute;left:0;top:-23px;width:100%;height:24px}
+.band svg.bot{position:absolute;left:0;bottom:-30px;width:100%;height:32px}
+.tickw{overflow:hidden}
+.tick{display:flex;width:max-content;animation:slide 38s linear infinite;padding:18px 0}
+.tick span{display:flex;align-items:center;gap:26px;padding-right:26px;font:600 clamp(22px,2.4vw,34px)/1 var(--serif);font-variation-settings:"SOFT" 100;white-space:nowrap}
+.tick span i{width:16px;height:18px;background:var(--black);clip-path:polygon(50% 0,100% 25%,100% 75%,50% 100%,0 75%,0 25%)}
+.tick span em{font-weight:400}
+@keyframes slide{to{transform:translateX(-50%)}}
+
+/* work */
+.wgrid{display:grid;grid-template-columns:1.6fr 1fr;grid-template-rows:auto;gap:var(--gap)}
+.case{grid-row:span 3;min-height:560px;background:#0D0B0A url(img/lyck.webp) left top/cover}
+.case::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,transparent 50%,rgba(0,0,0,.85))}
+.case .cap{position:absolute;left:24px;right:24px;bottom:22px;z-index:2;display:flex;justify-content:space-between;align-items:flex-end;gap:16px;flex-wrap:wrap}
+.case .cap b{display:block;font:600 34px/1 var(--serif);font-variation-settings:"SOFT" 100}
+.case .cap span{color:#D8D0C2;font-size:15px}
+.case .go{background:var(--honey);color:var(--black);border-radius:99px;padding:11px 16px;font:600 14px/1 var(--sans)}
+.quote{padding:clamp(22px,2.6vw,32px);display:flex;flex-direction:column;justify-content:space-between;gap:18px;margin:0}
+.quote::before{content:"“";position:absolute;right:18px;top:-14px;font:600 120px/1 var(--serif);color:var(--honey);opacity:.9}
+.quote blockquote{margin:0;font:400 clamp(19px,1.7vw,24px)/1.32 var(--serif);font-variation-settings:"SOFT" 100;font-style:italic;max-width:30ch;position:relative}
+.quote cite{font:700 12px/1 var(--sans);letter-spacing:.14em;text-transform:uppercase;font-style:normal;color:var(--honey)}
+.stars{display:flex;gap:4px}
+.stars i{width:14px;height:15px;background:var(--honey);clip-path:polygon(50% 0,100% 25%,100% 75%,50% 100%,0 75%,0 25%)}
+.wstat{padding:20px 24px;display:flex;justify-content:space-between;align-items:center;gap:12px;background:var(--honey);color:var(--black)}
+.wstat b{font:600 28px/1 var(--serif);font-variation-settings:"SOFT" 100}
+.wstat span{font-size:14px;max-width:24ch;text-align:right}
+
+/* inside the hive: honeycomb path with Honey flying along it */
+.hive{position:relative;height:580px;border-radius:var(--r);background:var(--tile);overflow:hidden}
+.hive svg.path{position:absolute;inset:0;width:100%;height:100%}
+.hx{position:absolute;width:16%;transform:translate(-50%,-50%)}
+.hx .cell{position:relative;width:100%;aspect-ratio:1/1.1547;clip-path:polygon(50% 0,100% 25%,100% 75%,50% 100%,0 75%,0 25%);overflow:hidden}
+.hx .cell .bee{--bh:64%;bottom:10%}
+.hx .n{position:absolute;left:50%;top:12%;transform:translateX(-50%);z-index:3;font:700 15px/1 var(--serif);color:rgba(5,5,5,.55)}
+.hx .lbl{position:absolute;top:calc(100% + 12px);left:50%;transform:translateX(-50%);width:210px;text-align:center}
+.hx .lbl b{display:block;font:600 21px/1.1 var(--serif);font-variation-settings:"SOFT" 100;color:var(--c)}
+.hx .lbl span{display:block;font-size:13.5px;line-height:1.4;color:var(--mute);margin-top:4px}
+.hx.up .lbl{top:auto;bottom:calc(100% + 12px)}
+.flyer{position:absolute;left:0;top:0;width:78px;z-index:6;pointer-events:none;filter:drop-shadow(0 10px 10px rgba(0,0,0,.5));will-change:transform}
+.hivenote{position:absolute;left:50%;transform:translateX(-50%);top:20px;white-space:nowrap;background:var(--honey);color:var(--black);border-radius:99px;padding:10px 16px;font:600 14px/1 var(--sans);z-index:4}
+
+/* services */
+.sgrid{display:grid;grid-template-columns:repeat(4,1fr);grid-auto-rows:minmax(210px,auto);gap:var(--gap)}
+.svc{padding:24px;display:flex;flex-direction:column;justify-content:flex-end;gap:8px;transition:box-shadow .3s,transform .3s}
+.svc:hover{box-shadow:inset 0 0 0 1.5px var(--honey);transform:translateY(-3px)}
+.svc h3{font-size:clamp(24px,2.1vw,30px);line-height:1}
+.svc p{font-size:15px;line-height:1.45;color:var(--mute);max-width:34ch}
+.svc .hexi{position:absolute;left:24px;top:22px;width:46px;height:52px;clip-path:polygon(50% 0,100% 25%,100% 75%,50% 100%,0 75%,0 25%);background:var(--honey);display:grid;place-items:center;color:var(--black);font:700 20px/1 var(--serif)}
+.svc.wide{grid-column:span 2}
+.svc.honey{background:var(--honey);color:var(--black)}
+.svc.honey p{color:#3A2A08}
+.svc.honey .hexi{background:var(--black);color:var(--honey)}
+
+/* ask honey */
+.fgrid{display:grid;grid-template-columns:.85fr 1.4fr;gap:var(--gap)}
+.ask{min-height:480px;padding:28px;color:var(--black)}
+.ask h2{font-size:clamp(36px,3.8vw,56px);line-height:.96;position:relative;z-index:3}
+.ask p{position:relative;z-index:3;font-size:16px;max-width:28ch;color:#3A2E22;margin-top:12px}
+.ask .bee{--bh:58%}
+.faq{background:var(--tile);border-radius:var(--r);box-shadow:inset 0 0 0 1px var(--line);padding:12px 26px}
+.faq details{border-bottom:1px solid var(--line)}
+.faq details:last-child{border-bottom:0}
+.faq summary{list-style:none;cursor:pointer;display:flex;justify-content:space-between;align-items:center;gap:16px;padding:22px 0;font:600 clamp(18px,1.6vw,22px)/1.25 var(--serif);font-variation-settings:"SOFT" 100}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary i{flex:none;width:32px;height:36px;clip-path:polygon(50% 0,100% 25%,100% 75%,50% 100%,0 75%,0 25%);background:var(--honey);color:var(--black);display:grid;place-items:center;font:600 18px/1 var(--sans);font-style:normal;transition:transform .3s}
+.faq details[open] summary i{transform:rotate(45deg)}
+.faq .ans{display:flex;gap:12px;align-items:flex-start;padding:0 0 22px}
+.faq .ans img{width:42px;flex:none}
+.faq .ans p{background:var(--cream);color:var(--black);border-radius:4px 18px 18px 18px;padding:12px 16px;font-size:15.5px;line-height:1.5}
+
+/* site check */
+.cgrid{display:grid;grid-template-columns:1fr 1.15fr;gap:var(--gap)}
+.det{min-height:500px}
+.det .bee{--bh:80%}
+.det .say{position:absolute;left:22px;top:60px;z-index:4;max-width:250px;background:var(--cream);color:var(--black);border-radius:20px 20px 20px 6px;padding:14px 16px;font:500 16px/1.35 var(--serif);font-variation-settings:"SOFT" 100;box-shadow:0 6px 0 var(--black)}
+.form{background:var(--honey);color:var(--black);padding:clamp(24px,3vw,40px);display:flex;flex-direction:column;gap:18px}
+.form h2{font-size:clamp(34px,3.8vw,56px);line-height:.96}
+.form p{color:#3A2A08;max-width:44ch}
+.form form{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:6px}
+.form label{display:grid;gap:6px;font:700 12px/1 var(--sans);letter-spacing:.1em;text-transform:uppercase}
+.form label.full{grid-column:1/-1}
+.form input{font:500 16px/1.2 var(--sans);padding:15px 16px;border-radius:14px;border:2px solid var(--black);background:#FFF6DE;color:var(--black);min-width:0}
+.form input:focus{outline:3px solid var(--black);outline-offset:2px}
+.form button{grid-column:1/-1;justify-self:start}
+.done{display:none;font:600 20px/1.3 var(--serif);font-variation-settings:"SOFT" 100}
+.form.sent form{display:none}.form.sent .done{display:block}
+
+/* footer */
+.foot{position:relative;margin-top:70px;background:var(--honey);color:var(--black);padding-block:70px 28px}
+.fbig{display:grid;grid-template-columns:1.4fr 1fr;gap:32px;align-items:end}
+.fbig h2{font-size:clamp(42px,6vw,96px);line-height:.92}
+.fbig .r{display:grid;gap:18px;justify-items:start}
+.fbig .r p{color:#3A2A08;font-size:17px}
+.fcrew{display:flex;gap:8px}
+.fcrew span{position:relative;width:58px;height:58px;border-radius:16px;overflow:hidden;box-shadow:0 0 0 2px var(--black)}
+.fcrew span .bee{--bh:70%}
+.fl{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;margin-top:48px;padding-top:20px;border-top:1.5px solid rgba(5,5,5,.25);font-size:14px;color:#3A2A08}
+
+
+/* How it works: the section pins while you scroll, so Honey has time to visit each bee */
+.pin{height:260vh;position:relative}
+.pin .hive{position:sticky;top:96px}
+.hx{cursor:pointer;transition:opacity .4s}
+.hx .cell{transition:transform .5s cubic-bezier(.34,1.56,.64,1)}
+.hive.live .hx{opacity:.45}
+.hive.live .hx.on{opacity:1}
+.hive.live .hx.on .cell{transform:scale(1.1)}
+.hx .cell .bee{--bh:auto;height:auto;width:74%;bottom:auto;top:52%;left:50%;transform:translate(-50%,-50%)}
+.hx:hover .cell .bee{transform:translate(-50%,-54%) rotate(-3deg)}
+.prog{position:absolute;right:22px;top:20px;display:flex;gap:6px;z-index:4}
+.prog i{width:28px;height:5px;border-radius:9px;background:rgba(246,238,220,.18);overflow:hidden;position:relative}
+.prog i b{position:absolute;inset:0;background:var(--honey);transform-origin:left;transform:scaleX(var(--p,0))}
+
+/* lyck: whole homepage in a browser frame with notes */
+.case{padding:18px 18px 0;background:var(--tile);min-height:0;cursor:pointer}
+.case::after{display:none}
+.browser{border-radius:14px;overflow:hidden;background:#FAF7EE;box-shadow:0 20px 40px -18px rgba(0,0,0,.7)}
+.bbar{display:flex;align-items:center;gap:7px;padding:10px 12px;background:#E9E3D4}
+.bbar>i{width:10px;height:10px;border-radius:50%;background:#C9BFA9}
+.bbar .url{flex:1;margin:0 10px;background:#FAF7EE;border-radius:99px;padding:6px 12px;font:500 12.5px/1 var(--sans);color:#4A4236;display:flex;align-items:center;gap:8px;max-width:360px}
+.ldot{width:8px;height:8px;border-radius:50%;background:#2FB45A;box-shadow:0 0 0 0 rgba(47,180,90,.6);animation:ping 2s infinite}
+@keyframes ping{70%{box-shadow:0 0 0 8px rgba(47,180,90,0)}}
+.livetag{font:700 10.5px/1 var(--sans);letter-spacing:.14em;text-transform:uppercase;background:#2FB45A;color:#fff;border-radius:99px;padding:6px 9px}
+.shot{position:relative}
+.shot img{display:block;width:100%}
+.note{position:absolute;display:flex;align-items:center;gap:8px;background:var(--black);color:var(--cream);border-radius:99px;padding:6px 12px 6px 6px;font:600 12.5px/1.1 var(--sans);white-space:nowrap;box-shadow:0 8px 20px -6px rgba(0,0,0,.6);animation:bob 4s ease-in-out infinite}
+.note b{width:22px;height:24px;display:grid;place-items:center;background:var(--honey);color:var(--black);clip-path:polygon(50% 0,100% 25%,100% 75%,50% 100%,0 75%,0 25%);font-size:11px}
+.note:nth-of-type(2){animation-delay:-1s}.note:nth-of-type(3){animation-delay:-2s}.note:nth-of-type(4){animation-delay:-3s}
+@keyframes bob{50%{transform:translateY(-4px)}}
+.case .cap{position:static;display:flex;justify-content:space-between;align-items:center;gap:16px;flex-wrap:wrap;padding:18px 6px 20px}
+.case .go{cursor:pointer}
+.wgrid{grid-template-rows:auto auto auto}
+.quote,.svc,.ask,.det{cursor:pointer}
+.svc .more,.wstat{cursor:pointer}
+.svc .more{position:absolute;right:20px;top:24px;font:700 11px/1 var(--sans);letter-spacing:.12em;text-transform:uppercase;opacity:.6}
+
+/* pop-out panel */
+.pop{position:fixed;inset:0;z-index:100;display:grid;place-items:center;padding:max(20px,env(safe-area-inset-top,0px)) max(16px,env(safe-area-inset-right,0px)) max(20px,env(safe-area-inset-bottom,0px)) max(16px,env(safe-area-inset-left,0px));visibility:hidden;pointer-events:none}
+.pop.open{visibility:visible;pointer-events:auto}
+.pop .scrim{position:absolute;inset:0;background:rgba(5,5,5,.6);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);opacity:0;transition:opacity .35s}
+.pop.open .scrim{opacity:1}
+.card{position:relative;width:min(920px,100%);overflow:hidden;overscroll-behavior:contain;display:grid;grid-template-columns:.85fr 1.15fr;background:var(--tile);border-radius:28px;box-shadow:0 40px 90px -20px rgba(0,0,0,.8),inset 0 0 0 1px var(--line);transform:translateY(30px) scale(.96);opacity:0;transition:transform .45s cubic-bezier(.2,.9,.25,1.15),opacity .3s}
+.pop.open .card{transform:none;opacity:1}
+.card .art{position:relative;min-height:340px}
+.card .art .bee{--bh:78%}
+.card .art img.full{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:left top}
+.card .art .big{position:absolute;inset:0;display:grid;place-items:center;font:600 120px/1 var(--serif);color:var(--black);opacity:.85}
+.card .txt{padding:clamp(24px,3.4vw,44px);display:flex;flex-direction:column;gap:14px}
+.card h3{font-size:clamp(30px,3.4vw,46px);line-height:1}
+.card h3 em{color:var(--pc,var(--honey))}
+.card .lede{color:#D8D0C2;font-size:17px}
+.card ul{margin:4px 0 0;padding:0;list-style:none;display:grid;gap:10px}
+.card li{display:flex;gap:12px;align-items:flex-start;color:var(--mute);font-size:15.5px;line-height:1.45}
+.card li::before{content:"";flex:none;width:13px;height:15px;margin-top:4px;background:var(--pc,var(--honey));clip-path:polygon(50% 0,100% 25%,100% 75%,50% 100%,0 75%,0 25%)}
+.card .acts{display:flex;gap:12px;flex-wrap:wrap;margin-top:8px}
+.card .ghost{display:inline-flex;align-items:center;border-radius:99px;padding:15px 22px;font:600 15px/1 var(--sans);box-shadow:inset 0 0 0 1.5px var(--line);color:var(--cream)}
+.card .x{position:absolute;right:14px;top:14px;z-index:5;width:42px;height:42px;border-radius:50%;border:0;background:var(--black);color:var(--cream);font:400 24px/1 var(--sans);cursor:pointer}
+@media (max-width:760px){.card{grid-template-columns:1fr;border-radius:22px}.card .art{min-height:170px}.card .txt{padding:20px;gap:10px}.card .lede{font-size:15.5px}.card li{font-size:14.5px}}
+.pop{overflow:hidden}
+@media (max-width:1060px){.pin{height:auto}.pin .hive{position:relative;top:auto}.prog{display:none}.hive.live .hx{opacity:1}.hive.live .hx.on .cell{transform:none}.hx .cell .bee{width:78%}.note{font-size:10px;padding:4px 9px 4px 4px}.note b{width:18px;height:20px}}
+@media (max-width:520px){.note{display:none}.note:first-of-type,.note:nth-of-type(2){display:flex}}
+
+/* linen: a woven texture with a faint pressed honeycomb, laid over the colour underneath */
+.lead,.svc.honey,.form,.foot,.hive{isolation:isolate}
+.lead::before,.svc.honey::before,.form::before,.foot::before,.hive::before{content:"";position:absolute;inset:0;z-index:-1;border-radius:inherit;background:url(img/linen-y.jpg) center/cover;mix-blend-mode:overlay;pointer-events:none}
+.hive::before{background-image:url(img/linen-d.jpg)}
+.foot::before{background-size:1600px auto;background-repeat:repeat}
+
+/* hero order: numbered steps that read left to right */
+.pill b{display:inline-grid;place-items:center;width:18px;height:20px;margin:-4px 7px -4px -4px;background:var(--honey);color:var(--black);clip-path:polygon(50% 0,100% 25%,100% 75%,50% 100%,0 75%,0 25%);font-size:10.5px}
+.nxt{position:absolute;right:14px;bottom:14px;z-index:4;font:700 11px/1 var(--sans);letter-spacing:.08em;text-transform:uppercase;background:rgba(5,5,5,.72);color:var(--cream);padding:7px 10px;border-radius:99px;transition:opacity .3s}
+.crew:hover .nxt{opacity:0}
+/* Bees sized by tile width so each one is the same size and nothing is cropped */
+.fit .bee{height:auto;width:calc(var(--w,.64) * 100%);left:50%;transform:translateX(-50%)}
+.fit:hover .bee,.t.fit:hover .bee{transform:translateX(-50%) translateY(-4%) rotate(-3deg)}
+.b-design{--w:.84}.b-check{--w:.64}.b-build{--w:.92}.b-care{--w:.68}.b-launch{--w:.92}.b-ask{--w:.6}
+.det.fit .bee{width:calc(var(--w) * 92%)}
+.ask.fit .bee{width:calc(var(--w) * 88%)}
+.card .art.fit .bee{width:min(100%,calc(var(--w) * 135%))}
+/* lyck features listed under the screenshot, not on it */
+.feats{list-style:none;margin:16px 6px 0;padding:0;display:flex;flex-wrap:wrap;gap:8px}
+.feats li{display:flex;align-items:center;gap:8px;background:#1C1814;border-radius:99px;padding:8px 13px;font:600 13px/1 var(--sans);color:#E8E0D2}
+.feats li::before{content:"";width:10px;height:11px;background:var(--honey);clip-path:polygon(50% 0,100% 25%,100% 75%,50% 100%,0 75%,0 25%)}
+.case .cap .go{color:var(--black)}
+.rk9{padding:58px 24px 24px;display:flex;flex-direction:column;justify-content:flex-end;gap:6px;min-height:180px}
+.rk9 b{font:600 26px/1 var(--serif);font-variation-settings:"SOFT" 100}
+.rk9 span:not(.pill):not(.go2){color:var(--mute);font-size:15px}
+.rk9 .go2{margin-top:8px;align-self:flex-start;background:var(--cream);color:var(--black);border-radius:99px;padding:10px 15px;font:600 14px/1 var(--sans)}
+@media (max-width:1060px){.wstat{grid-column:auto}}
+@media (max-width:520px){.nxt{display:none}}
+.wstat{grid-column:1/-1}
+/* icons */
+.svc .hexi svg{width:22px;height:22px}
+.svc.honey .hexi svg{color:var(--honey)}
+/* service pop art */
+.iconart{background:var(--honey);isolation:isolate}
+.iconart::before{content:"";position:absolute;inset:0;z-index:-1;background:url(img/linen-y.jpg) center/cover;mix-blend-mode:overlay}
+.iconart .bighex{position:absolute;left:50%;top:46%;transform:translate(-50%,-50%);width:150px;height:173px;background:var(--black);color:var(--honey);clip-path:polygon(50% 0,100% 25%,100% 75%,50% 100%,0 75%,0 25%);display:grid;place-items:center}
+.iconart .bighex svg{width:64px;height:64px}
+.iconart i{position:absolute;width:60px;height:69px;border:0;background:rgba(5,5,5,.1);clip-path:polygon(50% 0,100% 25%,100% 75%,50% 100%,0 75%,0 25%)}
+.iconart .h1{left:14%;top:16%}.iconart .h2{right:12%;top:58%;width:44px;height:51px}.iconart .h3{left:22%;bottom:12%;width:34px;height:39px}
+.iconart .inc{position:absolute;left:50%;bottom:22px;transform:translateX(-50%);white-space:nowrap;background:var(--black);color:var(--cream);border-radius:99px;padding:8px 13px;font:700 11px/1 var(--sans);letter-spacing:.1em;text-transform:uppercase}
+.card ul{grid-template-columns:1fr 1fr;gap:12px 18px}
+@media (max-width:760px){.card ul{grid-template-columns:1fr}}
+/* plain FAQ answers */
+.faq .ans{padding:0 0 22px}
+.faq .ans p{background:none;color:#D8D0C2;border-radius:0;padding:2px 0 2px 16px;border-left:3px solid var(--honey);font-size:16px;max-width:60ch}
+/* footer */
+.foot{background:var(--black);color:var(--cream);margin-top:40px;padding-block:56px 28px;border-top:1px solid var(--line)}
+.foot::before{display:none}
+.fgrid2{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:32px}
+.fbrand{display:grid;gap:14px;justify-items:start}
+.fbrand p{color:var(--mute)}
+.fbrand .btn.dark{background:var(--honey);color:var(--black)}
+.fcol{display:grid;gap:10px;align-content:start;font-size:15px}
+.fcol b{font:700 12px/1 var(--sans);letter-spacing:.16em;text-transform:uppercase;color:var(--honey);margin-bottom:4px}
+.fcol a,.fcol span{color:var(--mute)}
+.fcol a:hover{color:var(--cream)}
+.foot .fl{border-top-color:var(--line);color:var(--mute);margin-top:40px}
+@media (max-width:760px){.fgrid2{grid-template-columns:1fr 1fr}.fbrand{grid-column:1/-1}}
+
+/* friendlier band: rounded, inset, gently tilted */
+.band{margin-top:40px;border-radius:0;transform:none;box-shadow:none;overflow:hidden;clip-path:polygon(28px 0,calc(100% - 28px) 0,100% 50%,calc(100% - 28px) 100%,28px 100%,0 50%)}
+.band .tick{padding:16px 0}
+/* lyck hero video sits exactly over the photo in the screenshot */
+.shot .hv{position:absolute;left:41.4%;top:7.67%;width:58.6%;height:92.33%;object-fit:cover;object-position:70% 50%;opacity:0;transition:opacity .6s}
+.shot .hv.on{opacity:1}
+.ldot.amber{background:#F2B32B;animation:none}
+.livetag.soon{background:#F2B32B;color:#050505}
+.wgrid{grid-template-columns:1.6fr 1fr}
+.wgrid .case:not(.c2){grid-row:1/span 2}
+.case.c2{grid-column:1;grid-row:3}
+.rkinfo{grid-column:2;grid-row:3}
+.wstat{grid-row:4}
+.rkinfo{padding:58px 26px 26px;display:flex;flex-direction:column;justify-content:flex-end;gap:12px}
+.rkinfo .rklogo{width:84px;margin:auto 0 10px;opacity:.95}
+.rkinfo b{font:600 clamp(24px,2.2vw,32px)/1.05 var(--serif);font-variation-settings:"SOFT" 100}
+.rkinfo p{color:var(--mute);font-size:15.5px;max-width:34ch}
+.rkinfo .go2{align-self:flex-start;margin-top:6px;background:var(--cream);color:var(--black);border-radius:99px;padding:11px 16px;font:600 14px/1 var(--sans)}
+.det .say{box-shadow:none}
+.pin{height:auto}.pin .hive{position:relative;top:auto}
+@media (max-width:1060px){.wgrid .case:not(.c2),.case.c2,.rkinfo,.wstat{grid-column:auto;grid-row:auto}}
+
+/* RK9 info tile: phone mockup fills the space */
+.rkinfo{position:relative;justify-content:flex-end}
+.rkinfo .rkphone{position:absolute;right:22px;top:22px;bottom:22px;height:calc(100% - 44px);width:auto;max-width:44%;object-fit:contain;filter:drop-shadow(0 20px 30px rgba(0,0,0,.6))}
+.rkinfo .rklogo{width:64px;margin:0 0 6px}
+.rkinfo>b,.rkinfo>p,.rkinfo>.go2,.rkinfo>.rklogo{position:relative;max-width:50%}
+@media (max-width:520px){.rkinfo .rkphone{max-width:40%}.rkinfo>b{font-size:22px}}
+/* browser frames without the address bar */
+.browser{border-radius:12px}
+/* services: hovering a tile turns it honey yellow */
+.svc.dk{transition:background .35s ease,color .35s ease,transform .3s,box-shadow .3s}
+.svc.dk:hover,.svc.dk:focus-visible{background:var(--honey);color:var(--black);box-shadow:none}
+.svc.dk:hover p,.svc.dk:focus-visible p{color:#3A2A08}
+.svc.dk:hover .hexi{background:var(--black);color:var(--honey)}
+.svc.dk .hexi{transition:background .35s,color .35s}
+/* How it works: honey trail fills in behind Honey, a step tag rides with her */
+.hive svg.path .trail{stroke:#F2B32B;stroke-width:3.5}
+.flyer{transition:filter .3s}
+.htag{position:absolute;left:0;top:0;z-index:7;pointer-events:none;background:var(--cream);color:var(--black);border-radius:99px;padding:7px 12px;font:700 12px/1 var(--sans);letter-spacing:.06em;white-space:nowrap;will-change:transform;transition:opacity .3s}
+.htag b{color:#050505}
+.htag::before{content:"";display:inline-block;width:9px;height:10px;margin-right:7px;vertical-align:-1px;background:var(--c,#F2B32B);clip-path:polygon(50% 0,100% 25%,100% 75%,50% 100%,0 75%,0 25%)}
+.hx.on .cell{animation:land .5s cubic-bezier(.34,1.56,.64,1)}
+@keyframes land{0%{transform:scale(1)}50%{transform:scale(1.16)}100%{transform:scale(1.1)}}
+@keyframes flap{0%,100%{transform:scaleY(1)}50%{transform:scaleY(.94)}}
+@media (max-width:1060px){.htag{display:none}}
+
+/* hero: clear statement of what we do, plus a real website in the grid */
+.kick{position:relative;font:700 12px/1 var(--sans);letter-spacing:.18em;text-transform:uppercase;color:#3A2A08;display:inline-flex;align-items:center;gap:9px}
+.kick::before{content:"";width:11px;height:12px;background:var(--black);clip-path:polygon(50% 0,100% 25%,100% 75%,50% 100%,0 75%,0 25%)}
+.worktile{background:#0D0B0A;cursor:pointer}
+.worktile .wv{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:60% 50%;transition:transform .6s cubic-bezier(.2,.8,.2,1)}
+.worktile:hover .wv{transform:scale(1.05)}
+.worktile::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,transparent 45%,rgba(0,0,0,.7))}
+.worktile .wcap{position:absolute;left:16px;bottom:14px;z-index:3;color:#fff;font:500 13px/1.3 var(--sans);display:grid}
+.worktile .wcap b{font:600 22px/1 var(--serif);font-variation-settings:"SOFT" 100}
+/* rk9 card, full width, in RK9's own night colours until the live screenshot arrives */
+.rkcard{grid-column:1/-1;grid-row:3;background:#0B1322;box-shadow:inset 0 0 0 1px #1C2740;padding:28px;cursor:pointer;min-height:0}
+.rkcard{display:grid;grid-template-columns:1.55fr 1fr;gap:28px;align-items:center}
+.rkcard .rkl{display:grid;gap:12px;justify-items:start}
+.rkshot{box-shadow:0 24px 50px -20px rgba(0,0,0,.8)}
+@media (max-width:1060px){.rkcard{grid-template-columns:1fr}}
+.rkcard .soonpill{position:static;background:#F2B32B;color:#050505}
+.rkcard .rklogo{width:72px}
+.rkcard b{font:600 clamp(26px,2.6vw,36px)/1 var(--serif);font-variation-settings:"SOFT" 100}
+.rkcard p{color:#AEB6C6;font-size:16px;max-width:52ch}
+.rkcard .feats{margin:4px 0 0}
+.rkcard .feats li{background:#152036}
+.rkbtns{display:flex;gap:10px;flex-wrap:wrap;margin-top:6px}
+.rkbtns .go{background:var(--honey);color:var(--black);border-radius:99px;padding:11px 16px;font:600 14px/1 var(--sans)}
+.rkbtns .go2{background:var(--cream);color:var(--black);border-radius:99px;padding:11px 16px;font:600 14px/1 var(--sans)}
+.card .art.logoart img.full{object-fit:contain;padding:22%}
+@media (max-width:1060px){.rkcard{grid-column:auto;grid-row:auto}}
+
+/* step navigation inside the pop-out */
+.stepnav{display:flex;align-items:center;gap:8px;margin:-6px 0 4px;padding-right:44px}
+.sdots{display:flex;gap:6px;flex:1;min-width:0}
+.sdot{flex:1;min-width:0;display:flex;align-items:center;gap:7px;border:0;cursor:pointer;background:#1C1814;color:var(--mute);border-radius:99px;padding:6px 10px 6px 6px;font:600 12px/1 var(--sans);transition:background .25s,color .25s}
+.sdot b{flex:none;width:20px;height:22px;display:grid;place-items:center;background:var(--c);color:var(--black);clip-path:polygon(50% 0,100% 25%,100% 75%,50% 100%,0 75%,0 25%);font-size:11px}
+.sdot span{overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.sdot.on{background:var(--cream);color:var(--black)}
+.sdot:hover{color:var(--cream)}.sdot.on:hover{color:var(--black)}
+.sbtn{flex:none;width:36px;height:36px;border-radius:50%;border:0;background:var(--honey);color:var(--black);font:700 16px/1 var(--sans);cursor:pointer}
+.card.swap .txt,.card.swap .art{animation:swapin .35s ease}
+@keyframes swapin{from{opacity:.2;transform:translateY(6px)}}
+@media (max-width:760px){.sdot span{display:none}.sdot{flex:none;padding:6px}}
+.card .x{z-index:6}
+.hive{cursor:default}
+
+.rv.go{animation:rise .9s cubic-bezier(.2,.8,.2,1) both}
+@keyframes rise{from{transform:translateY(28px);opacity:.35}}
+
+@media (max-width:1060px){
+  .hgrid{grid-template-columns:repeat(2,1fr);grid-template-rows:auto;height:auto;min-height:0}
+  .hgrid .lead{grid-column:1/-1;min-height:440px}
+  .hgrid .crew{aspect-ratio:1/1}
+  .sgrid{grid-template-columns:repeat(2,1fr)}
+  .fgrid,.cgrid,.wgrid,.fbig{grid-template-columns:1fr}
+  .wgrid{grid-template-rows:auto}
+  .case{grid-row:auto;min-height:380px}
+  .links a:not(.btn){display:none}
+  .hive{height:auto;padding:24px;display:grid;gap:26px}
+  .hive svg.path,.flyer,.hivenote{display:none}
+  .hx,.hx.up{position:relative;left:auto!important;top:auto!important;transform:none;width:100%;display:grid;grid-template-columns:120px 1fr;gap:18px;align-items:center}
+  .hx .cell{width:120px}
+  .hx .lbl,.hx.up .lbl{position:static;transform:none;text-align:left;width:auto}
+}
+@media (max-width:520px){
+  :root{--gap:10px;--r:18px}
+  section{padding-block:44px}
+  .svc.wide{grid-column:1/-1}
+  .sgrid{grid-template-columns:1fr}
+  .form form{grid-template-columns:1fr}
+  .pill{left:10px;top:10px;font-size:9.5px;padding:6px 9px}
+  .hello span{display:none}
+  .crew .meet{display:none}
+  .det .say{max-width:190px;font-size:14px}
+  .hx{grid-template-columns:96px 1fr}.hx .cell{width:96px}
+}
+@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
+:focus-visible{outline:2px solid var(--honey);outline-offset:3px}
+
+/* ===== Tidy system (v13) =====
+   Colour: honey filled for actions and brand moments only. Type: 7 sizes (72 48 28 20 16 14 12).
+   Space: 4 8 12 16 24 32 48 64 96. Corners: 99 22 12. Buttons: filled and outline, 48 and 40 tall.
+   Motion: 150 / 250 / 450ms on one smooth curve, bounce for bees only. */
+:root{--tile:#19150F;--line:#3A322A;--ease:cubic-bezier(.2,.8,.2,1);--fast:150ms;--base:250ms;--slow:450ms;--r:22px;--rs:12px}
+
+/* colour roles */
+.quote::before{color:var(--cream);opacity:.25}
+.stars i{background:var(--cream)}
+.quote cite{color:var(--cream);letter-spacing:0;text-transform:none;font:600 14px/1.2 var(--sans)}
+.eyebrow{color:var(--cream);letter-spacing:0;text-transform:none;font:600 14px/1 var(--sans)}
+.eyebrow::before{background:var(--honey)}
+.kick{letter-spacing:0;text-transform:none;font:600 14px/1.2 var(--sans)}
+.fcol b{color:var(--cream);letter-spacing:0;text-transform:none;font:600 14px/1 var(--sans)}
+.hx .n{color:var(--black)}
+
+/* headlines: the italic honey word lives in the hero only */
+.sh h2 em,.ask h2 em,.form h2 em,.fbig h2 em{font-style:normal;font-weight:inherit;color:inherit}
+.card h3 em{font-style:normal;font-weight:inherit}
+
+/* type scale */
+.lead h1{font-size:clamp(36px,3.5vw,56px);line-height:.92}
+.sh h2{font-size:clamp(44px,5vw,72px)}
+.ask h2,.form h2{font-size:clamp(34px,3.4vw,48px)}
+.card h3{font-size:clamp(28px,3.4vw,48px)}
+.svc h3,.case .cap b,.wstat b,.rkcard b,.rkinfo b,.tick span{font-size:28px}
+.tick span{font-size:clamp(20px,2vw,28px)}
+.quote blockquote,.faq summary,.hx .lbl b,.crew .meet b,.logo,.done{font-size:20px}
+.sh p,.lead p,.fbig .r p,.card .lede,.svc p,.card li,.faq .ans p,.rkcard p,.rkinfo p,.ask p,.form p,.det .say{font-size:16px}
+.case .cap span,.hx .lbl span,.crew .meet span,.fcol,.fl,.links,.wstat span,.hello span,.feats li,.htag,.hivenote,.note,.bbar .url{font-size:14px}
+.pill,.nxt,.svc .more,.livetag,.iconart .inc,.sdot,.form label,.lead .row small{font-size:12px;letter-spacing:.04em}
+.pill b,.note b,.sdot b{font-size:12px}
+.svc .more{opacity:.8}
+
+/* spacing */
+section{padding-block:64px}
+#work,#check{padding-top:96px}
+#how,#questions{padding-block:48px}
+.svc,.quote,.faq,.rk9{padding:24px}
+.hgrid .lead,.form,.rkcard,.card .txt{padding:40px}
+.ask{padding:24px}
+.rkinfo{padding:56px 24px 24px}
+
+/* questions sit straight on the page, no box */
+.faq{background:none;box-shadow:none;padding:0 8px}
+.faq details{border-bottom-color:var(--line)}
+
+/* corners: 99, 22, 12 */
+.crew .meet,.browser,.form input,.fcrew span,.det .say,.card .x{border-radius:var(--rs)}
+.card .x{border-radius:50%}
+.hello span{border-radius:12px 12px 4px 12px}
+.card{border-radius:var(--r)}
+.prog i{border-radius:99px}
+
+/* buttons: filled and outline */
+.btn,.case .go,.rkbtns .go{display:inline-flex;align-items:center;justify-content:center;gap:8px;height:48px;padding:0 22px;border-radius:99px;font:600 16px/1 var(--sans);background:var(--honey);color:var(--black);box-shadow:none;transition:filter var(--fast) var(--ease),transform var(--base) var(--ease)}
+.btn:hover,.case .go:hover,.rkbtns .go:hover{box-shadow:none;filter:brightness(1.07)}
+.btn.dark{background:var(--black);color:var(--honey)}
+.fbrand .btn.dark{background:var(--honey);color:var(--black)}
+.links .btn,.case .go,.rkbtns .go,.rkbtns .go2,.rkinfo .go2,.rk9 .go2{height:44px;padding:0 16px;font-size:14px}
+.rkbtns .go2,.rkinfo .go2,.rk9 .go2,.card .ghost{display:inline-flex;align-items:center;gap:8px;border-radius:99px;background:transparent;color:var(--cream);box-shadow:inset 0 0 0 1.5px #5A5045;font:600 14px/1 var(--sans);transition:box-shadow var(--fast) var(--ease)}
+.card .ghost{height:48px;padding:0 22px;font-size:16px}
+.hx .n{font-size:14px}
+.rkbtns .go2:hover,.card .ghost:hover{box-shadow:inset 0 0 0 1.5px var(--cream)}
+.sbtn,.card .x{width:44px;height:44px}
+.sdot{min-height:44px}
+.links a:not(.btn){display:inline-flex;align-items:center;min-height:44px}
+.fcol a,.fcol span{display:block;padding-block:11px}
+.form label{text-transform:none;letter-spacing:0;font:600 14px/1.2 var(--sans)}
+.logo{min-height:44px}
+@media (max-width:1060px){.links a:not(.btn){display:none}}
+.links .sh2{display:none}
+.logo{white-space:nowrap}
+
+/* focus: cream ring on dark, black ring on honey */
+:focus-visible{outline:3px solid var(--cream);outline-offset:3px}
+.lead :focus-visible,.form :focus-visible,.band :focus-visible,.iconart :focus-visible{outline-color:var(--black)}
+
+/* motion: Honey is the one thing that moves on her own */
+.logo img{animation:none}
+.logo:hover img{animation:buzz 1.6s ease-in-out 1}
+.tick{animation-duration:70s}
+.tickw:hover .tick{animation-play-state:paused}
+.links a:not(.btn){transition:color var(--fast) var(--ease)}
+.svc,.svc.dk{transition:background var(--base) var(--ease),color var(--base) var(--ease),transform var(--base) var(--ease),box-shadow var(--base) var(--ease)}
+.svc.dk .hexi{transition:background var(--base) var(--ease),color var(--base) var(--ease)}
+.crew .meet{transition:transform var(--slow) var(--ease)}
+.faq summary i{transition:transform var(--base) var(--ease)}
+.nxt,.htag{transition:opacity var(--base) var(--ease)}
+.pop .scrim{transition:opacity var(--slow) var(--ease)}
+.card{transition:transform var(--slow) var(--ease),opacity var(--base) var(--ease)}
+.sdot{transition:background var(--fast) var(--ease),color var(--fast) var(--ease)}
+.shot .hv{transition:opacity var(--slow) var(--ease)}
+.flyer{transition:filter var(--base) var(--ease)}
+.hx{transition:opacity var(--slow) var(--ease)}
+.rv.go{animation:rise var(--slow) var(--ease) both}
+.card.swap .txt,.card.swap .art{animation:swapin var(--base) var(--ease)}
+
+/* How it works: fade the pictures, never the words */
+.hive.live .hx{opacity:1}
+.hive.live .hx .cell{opacity:.45;transition:opacity var(--slow) var(--ease),transform .5s cubic-bezier(.34,1.56,.64,1)}
+.hive.live .hx.on .cell{opacity:1}
+
+@media (max-width:1060px){.hive.live .hx .cell{opacity:1}}
+@media (max-width:760px){.card .txt{padding:20px}}
+@media (max-width:520px){
+  :root{--r:18px}
+  section{padding-block:48px}
+  #work,#check{padding-top:64px}
+  .hgrid .lead,.form,.rkcard,.svc,.quote,.ask{padding:20px}
+  .pill{font-size:12px;padding:7px 10px}
+  .links .lg{display:none}.links .sh2{display:inline}
+  .links .btn{padding:0 14px}
+  .sdot{min-width:44px;justify-content:center}
+}
+@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+
+/* quotes sit in the middle of their box */
+.quote{justify-content:center;align-items:center;text-align:center;gap:16px;padding:40px 32px}
+.quote blockquote{margin:0 auto}
+.quote::before{right:50%;transform:translateX(50%);top:6px;font-size:84px;line-height:1}
+@media (max-width:520px){.quote{padding:36px 20px}}
+
+/* phones: stop the browser's own dark mode darkening our colours, and keep text at the size we set */
+:root{color-scheme:only dark}
+html{-webkit-text-size-adjust:100%;text-size-adjust:100%}
+@media (prefers-color-scheme:dark){:root{color-scheme:only dark}}
+@media (prefers-color-scheme:light){:root{color-scheme:only dark}}
+
+/* top bar never wraps, even with larger phone text */
+.nav .in{gap:12px}
+.logo{min-width:0;flex:1 1 auto;overflow:hidden}
+.logo img{flex:none}
+.links{flex:none}
+.links .btn{white-space:nowrap}
+
+/* pop-outs on phones: a full screen panel that scrolls, with the close button always in reach */
+.card{grid-template-columns:minmax(0,.85fr) minmax(0,1.15fr)}
+.card .txt,.card .art{min-width:0}
+.card h3{overflow-wrap:anywhere}
+@media (max-width:760px){
+  .pop{padding:0;place-items:stretch}
+  .card{width:100%;height:100%;max-height:none;border-radius:0;grid-template-columns:minmax(0,1fr);grid-template-rows:auto auto;align-content:start;overflow-y:auto;overscroll-behavior:contain;-webkit-overflow-scrolling:touch;transform:translateY(24px)}
+  .card .art{min-height:190px;max-height:34vh}
+  .card .txt{padding:20px 20px calc(28px + env(safe-area-inset-bottom,0px))}
+  .card .x{position:fixed;top:calc(12px + env(safe-area-inset-top,0px));right:12px;background:rgba(5,5,5,.85)}
+  .stepnav{padding-right:0;margin:0 0 6px;gap:6px}
+  .sdots{gap:4px}
+  .sdot{flex:1 1 0;min-width:0;padding:0;justify-content:center}
+  .sbtn{flex:none}
+  .card .acts{flex-direction:column;align-items:stretch}
+  .card .acts>*{justify-content:center}
+}
+
+@media (max-width:400px){.logo{font-size:17px;gap:8px}.logo img{width:30px;height:30px}.links .btn{padding:0 12px;font-size:14px}.lead .btn{font-size:15px;padding:0 18px;white-space:nowrap}}
+
+@media (max-width:340px){.logo{font-size:15px;gap:6px}.logo img{width:26px;height:26px}.links .btn{padding:0 10px;font-size:13px}}
+
+/* The waving bee never sits on top of the hero words */
+.lead .kick,.lead h1{padding-right:calc(clamp(74px,8.5vw,120px) + clamp(16px,2.4vw,32px) + 8px)}
+
+/* service pop-outs: a bee doing the job, on honey glass */
+.card .art.svcart .bee{bottom:0;width:min(96%,calc(var(--w) * 100%))}
+.card .art.svcart .inc{position:absolute;left:50%;top:18px;bottom:auto;transform:translateX(-50%);white-space:nowrap;background:var(--black);color:var(--cream);border-radius:99px;padding:8px 13px;font:700 12px/1 var(--sans);letter-spacing:.04em;z-index:4}
+@media (max-width:760px){.card .art.svcart{min-height:240px}.card .art.svcart .bee{width:auto;height:88%;max-width:94%}}
+
+/* ===== Phone design (v20) =====
+   Same site, rearranged for a phone: bees you swipe, Honey flying down a rail, services as a tap list.
+   Nothing here changes the desktop layout. */
+
+/* small things that help on every screen */
+html{color-scheme:only dark!important}
+a,button,summary,[role=button],input{touch-action:manipulation;-webkit-tap-highlight-color:transparent}
+section[id],main[id]{scroll-margin-top:84px}
+.shot img{height:auto}
+.skip{position:absolute;left:12px;top:-80px;z-index:200;background:var(--honey);color:var(--black);padding:15px 18px;border-radius:99px;font:600 14px/1 var(--sans)}
+.skip:focus{top:12px}
+.form .eyebrow::before{background:var(--black)}
+.crewrow{display:contents}
+.cdots{display:none}
+.om{display:none}
+/* touch screens: a tap should not leave things stuck in their hover look */
+@media (hover:none){
+  .t:hover .bee,.fit:hover .bee,.t.fit:hover .bee{transform:translateX(-50%)}
+  .hx:hover .cell .bee{transform:translate(-50%,-50%)}
+  .svc:hover{transform:none}
+  .svc.dk:hover{background:var(--tile);color:var(--cream)}
+  .svc.dk:hover p{color:var(--mute)}
+  .svc.dk:hover .hexi{background:var(--honey);color:var(--black)}
+  .crew:hover .nxt{opacity:1}
+  .t:active,.hx:active .cell{filter:brightness(.94)}
+}
+
+@media (max-width:1060px){
+  .od{display:none}.om{display:inline}
+  .nav .in{height:60px}
+  section{padding-block:40px}
+  #work,#check{padding-top:56px}
+  #how,#questions{padding-block:40px}
+  .band{margin-top:28px}
+  .sh{margin-bottom:20px;gap:10px}
+  .sh h2{font-size:34px;line-height:1;margin-top:10px}
+  .sh p{font-size:16px}
+
+  /* hero: the lead tile, then one row of bees to swipe through */
+  .hgrid{display:block}
+  .hgrid .lead{min-height:0;padding:20px}
+  .crewrow{display:flex;gap:10px;margin:10px -20px 0;padding:0 20px;overflow-x:auto;overscroll-behavior-x:contain;scroll-snap-type:x mandatory;scroll-padding-inline:20px;-webkit-overflow-scrolling:touch;scrollbar-width:none}
+  .crewrow::-webkit-scrollbar{display:none}
+  .crewrow::after{content:"";flex:0 0 10px}
+  .hgrid .crew{flex:0 0 min(74%,290px);aspect-ratio:auto;height:350px;scroll-snap-align:start}
+  .crewrow .pill,.crewrow .nxt{display:none}
+  .crewrow .crew .bee{bottom:132px;width:min(calc(var(--w,.64) * 108%),96%)}
+  .crew .meet{display:block;transform:none;inset:auto 10px 10px;padding:14px 16px;background:rgba(5,5,5,.9);backdrop-filter:none;-webkit-backdrop-filter:none;min-height:120px}
+  .crew .meet b{font-size:20px}
+  .crew .meet span{font-size:14px;line-height:1.4}
+  .cdots{display:flex;justify-content:center;gap:9px;margin-top:14px}
+  .cdots i{width:8px;height:9px;background:rgba(246,238,220,.28);clip-path:polygon(50% 0,100% 25%,100% 75%,50% 100%,0 75%,0 25%);transition:background var(--base) var(--ease),transform var(--base) var(--ease)}
+  .cdots i.on{background:var(--honey);transform:scale(1.35)}
+
+  /* our work: tighter, with plain feature lists */
+  .case{padding:14px 14px 0}
+  .feats{display:grid;gap:7px;margin:14px 4px 0}
+  .feats li,.rkcard .feats li{background:none;padding:0;border-radius:0;font:500 14px/1.35 var(--sans);color:#D8D0C2}
+  .case .cap{padding:14px 4px 16px}
+  .quote{padding:44px 22px 26px}
+  .rkcard{padding:16px;gap:18px}
+  .rkcard .feats{margin:2px 0 0}
+  .wstat{flex-direction:column;align-items:flex-start;gap:4px;padding:18px 20px}
+  .wstat span{text-align:left;max-width:none}
+
+  /* How it works: a rail down the left for Honey, steps beside it */
+  .hive{display:block;height:auto;padding:20px 14px 20px 12px}
+  .hive svg.path{display:block}
+  .flyer{display:block;width:46px}
+  .hx,.hx.up{grid-template-columns:92px minmax(0,1fr);gap:14px;padding-left:50px;min-height:118px}
+  .hx + .hx{margin-top:6px}
+  .hx .cell{width:92px}
+  .hx .lbl b{font-size:20px}
+  .hx .lbl span{font-size:14px}
+  .hive.live .hx .cell{opacity:.6}
+  .hive.live .hx.seen .cell,.hive.live .hx.on .cell{opacity:1}
+  .hive.live .hx.on .cell{transform:scale(1.08)}
+  .hx.on .cell{animation:none}
+
+  /* what you get: one list, tap a row for the detail */
+  .sgrid{display:block;grid-auto-rows:auto;background:var(--tile);border-radius:var(--r);box-shadow:inset 0 0 0 1px var(--line);overflow:hidden}
+  .svc,.svc.wide,.svc.honey,.svc.dk{display:grid;grid-template-columns:42px minmax(0,1fr) 18px;column-gap:14px;row-gap:2px;align-items:center;min-height:78px;padding:14px 16px;border-radius:0;background:none;color:var(--cream);box-shadow:none;transform:none}
+  .svc + .svc{border-top:1px solid var(--line)}
+  .svc.honey::before{display:none}
+  .svc .hexi,.svc.honey .hexi{position:static;grid-column:1;grid-row:1 / span 2;width:40px;height:46px;background:var(--honey);color:var(--black)}
+  .svc.honey .hexi svg{color:var(--black)}
+  .svc .hexi svg{width:20px;height:20px}
+  .svc h3{grid-column:2;grid-row:1;align-self:end;font-size:20px;line-height:1.15}
+  .svc p,.svc.honey p{grid-column:2;grid-row:2;align-self:start;max-width:none;font-size:14px;line-height:1.4;color:var(--mute)}
+  .svc .more{position:static;grid-column:3;grid-row:1 / span 2;justify-self:end;font-size:0;opacity:1}
+  .svc .more::after{content:"→";font:600 18px/1 var(--sans);color:var(--honey);letter-spacing:0}
+  .svc:active{background:#231D15}
+
+  /* questions: a short banner, not a tall tile */
+  .fgrid{gap:10px}
+  .ask{min-height:176px;padding:20px}
+  .ask h2{margin-top:0!important;max-width:60%;font-size:30px}
+  .ask p{max-width:56%;font-size:14px;margin-top:8px}
+  .ask.fit .bee,.ask.fit:hover .bee{left:auto;right:3%;bottom:0;transform:none;width:38%}
+  .faq summary{padding:18px 0;min-height:56px}
+
+  /* site check: a shorter picture above the form */
+  .cgrid{gap:10px}
+  .det{min-height:216px}
+  .det .say{left:16px;top:54px;max-width:52%;font-size:16px}
+  .det.fit .bee,.det.fit:hover .bee{left:auto;right:5%;transform:none;width:40%}
+  .form{padding:22px 20px;gap:14px}
+  .form h2{font-size:32px}
+
+  .foot{margin-top:24px;padding-block:40px 24px}
+}
+@media (max-width:420px){
+  .hello img{width:60px}
+  .lead .kick{padding-right:74px}
+  .lead h1{padding-right:0;margin-top:8px}
+}
+@media (max-width:360px){
+  .form .btn{white-space:nowrap;font-size:15px;padding:0 18px}
+  .hgrid .crew{flex-basis:78%;height:366px}
+  .crewrow .crew .bee{bottom:150px}
+  .crew .meet{min-height:136px}
+  .hx,.hx.up{grid-template-columns:80px minmax(0,1fr);padding-left:46px;gap:12px}
+  .hx .cell{width:80px}
+  .ask h2{font-size:26px}
+}
+
+/* hero never cuts off its own words: on shorter laptop screens the grid grows instead of clipping the lead tile */
+@media (min-width:1061px){
+  .hgrid{height:auto;min-height:max(580px,min(calc(100svh - 150px),800px));grid-template-rows:minmax(min-content,1.3fr) minmax(250px,1fr)}
+  .hgrid .lead{min-height:min-content}
+}
+@media (min-width:1061px) and (max-height:760px){
+  .hgrid .lead{padding:28px 36px;gap:12px!important}
+}
+/* pop-out step buttons on larger screens: numbers only, so names are never cut off */
+@media (min-width:761px){
+  .sdot{flex:none;width:44px;padding:0;justify-content:center}
+  .sdot span{display:none}
+  .sdots{flex:0 1 auto}
+  .stepnav{justify-content:flex-start}
+}
+
+/* ===== Review fixes (v22): the must-fix, should-fix and polish lists ===== */
+.vh{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
+button.go,button.more,button.flink,button.tlink{border:0;cursor:pointer;font-family:var(--sans)}
+button.more,button.flink,button.tlink{background:none;color:inherit;text-align:left}
+button.flink{padding:11px 0;color:var(--mute)}
+button.tlink{padding:12px 0}
+.fl button.flink{padding:11px 8px}
+
+/* small tags in normal case, like every other label */
+.pill,.nxt,.livetag,.iconart .inc,.card .art.svcart .inc{text-transform:none;letter-spacing:0;font-weight:600;font-size:14px}
+.pill{padding:8px 13px}
+.pill b{font-size:12px}
+
+/* motion: nothing moves for ever. Honey waves twice, then again when you point at her */
+.tick{animation:none}
+.hello img{animation:hov 2.2s ease-in-out 2}
+.hello:hover img{animation:hov2 2.2s ease-in-out 1}
+@keyframes hov2{50%{transform:translateY(-10px) rotate(3deg)}}
+
+/* Honey says who she is */
+.hello{flex-direction:column;align-items:center;gap:6px}
+.hello .hi{display:none}
+
+/* section intros sit under their headings */
+.sh{display:block}
+.sh p{margin-top:14px;max-width:56ch}
+
+/* The end of the work section is a real call to action */
+.wstat{cursor:default;gap:20px}
+.wstat>div{display:grid;gap:4px}
+.wstat span{text-align:left;max-width:none;font-size:16px;color:#3A2A08}
+
+/* what you get: each tile shows its own bee */
+.svc .sbee{position:absolute;left:20px;top:16px;height:136px;width:auto;max-width:none;pointer-events:none;filter:drop-shadow(0 10px 10px rgba(0,0,0,.3))}
+.sgrid{grid-auto-rows:minmax(304px,auto)}
+.svc.wide .sbee{left:auto;right:28px;top:auto;bottom:12px;height:auto;width:42%;max-height:86%;object-fit:contain;object-position:right bottom}
+.svc.wide h3,.svc.wide p{max-width:50%}
+.svc .more{position:absolute;right:8px;top:10px;padding:14px 12px;font:600 14px/1 var(--sans);letter-spacing:0;text-transform:none;opacity:.85}
+.svc .more::after{content:" →"}
+.svc,.quote,.det,.ask{cursor:default}
+.svc[data-pop],.quote[data-pop],.case[data-pop],.rkcard[data-pop]{cursor:pointer}
+
+/* who we are */
+.agrid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.15fr);gap:var(--gap);align-items:stretch}
+.atext{display:flex;flex-direction:column;justify-content:center;gap:14px;padding:12px clamp(0px,3vw,40px) 12px 0}
+.atext h2{font-size:clamp(34px,3.4vw,48px);line-height:.98;margin-top:4px}
+.atext p{color:#D8D0C2;font-size:16px;max-width:44ch}
+.atext p + p{color:var(--mute)}
+.ashot{background:#14110E;box-shadow:inset 0 0 0 1px var(--line)}
+.ashot img{display:block;width:100%;height:100%;min-height:300px;object-fit:cover;object-position:60% 50%}
+
+/* The form says what is wrong, and what happens to your details */
+.form .ferr{margin:0;max-width:none;font:600 15px/1.4 var(--sans);color:#6A1200;display:flex;gap:8px;align-items:flex-start}
+.form .ferr:empty{display:none}
+.form .ferr::before{content:"";flex:none;width:11px;height:12px;margin-top:4px;background:currentColor;clip-path:polygon(50% 0,100% 25%,100% 75%,50% 100%,0 75%,0 25%)}
+.form input[aria-invalid=true]{border-color:#6A1200;box-shadow:inset 0 0 0 1.5px #6A1200}
+.form input::placeholder{color:#5F5747;opacity:1}
+.form .fnote{margin:2px 0 0;max-width:none;font-size:14px;line-height:1.5}
+.tlink{font:inherit;font-weight:600;text-decoration:underline;text-underline-offset:3px;padding:12px 0}
+.done{outline:none}
+
+/* footer: everything that looks like a link is one */
+.flink{display:block;padding-block:11px;color:var(--mute);font-size:14px;line-height:1.6}
+.flink:hover{color:var(--cream)}
+.fl{align-items:center}
+.fl .flink{padding-inline:8px}
+
+/* pop-outs that show a website show all of it */
+.card .art.shotart img.full{object-fit:contain;object-position:center;padding:18px}
+@media (min-width:761px){.card.shot{grid-template-columns:minmax(0,1.3fr) minmax(0,1fr)}.card.shot ul{grid-template-columns:minmax(0,1fr)}}
+
+@media (min-width:1061px){
+  .hello .hi{display:block;background:var(--black);color:var(--cream);border-radius:99px;padding:7px 12px;margin:0;font:600 14px/1 var(--sans);box-shadow:none;white-space:nowrap}
+  /* A bigger headline, with the hero still fitting a laptop screen */
+  .lead h1{font-size:clamp(48px,4vw,64px);line-height:.94}
+  .hgrid{grid-template-rows:minmax(min-content,1.4fr) minmax(250px,1fr)}
+  .hgrid .lead{padding-block:34px}
+}
+@media (max-width:1060px){
+  .agrid{grid-template-columns:minmax(0,1fr)}
+  .atext{padding:0 0 6px}
+  .ashot img{min-height:0;aspect-ratio:4/3}
+  .sgrid{grid-auto-rows:auto}
+  .svc,.svc.wide,.svc.honey,.svc.dk{grid-template-columns:54px minmax(0,1fr) 44px}
+  .svc .sbee,.svc.wide .sbee{position:static;grid-column:1;grid-row:1 / span 2;width:54px;height:54px;max-height:none;object-fit:contain;object-position:center;filter:none}
+  .svc.wide h3,.svc.wide p{max-width:none}
+  .svc .more{position:static;grid-column:3;grid-row:1 / span 2;justify-self:end;display:grid;place-items:center end;min-width:44px;min-height:44px;padding:0;font-size:0;opacity:1}
+  .svc .more::after{content:"→";font:600 18px/1 var(--sans);color:var(--honey)}
+  .wstat .btn{align-self:stretch;justify-content:center}
+  .wstat{gap:14px}
+}
+/* tablets: the phone design with more room */
+@media (min-width:761px) and (max-width:1060px){
+  .nav .in{height:68px}
+  section{padding-block:56px}
+  #work,#check{padding-top:72px}
+  #how,#questions{padding-block:56px}
+  .sh h2{font-size:clamp(40px,5.2vw,54px)}
+  .lead h1{font-size:46px;padding-right:calc(clamp(74px,8.5vw,120px) + 40px)}
+  .hgrid .lead{padding:36px;gap:16px!important}
+  .hgrid .crew{flex-basis:300px;height:388px}
+  .crewrow{margin-top:14px;gap:14px}
+  .crewrow .crew .bee{bottom:136px}
+  .feats{grid-template-columns:1fr 1fr;column-gap:20px}
+  .wstat{flex-direction:row;align-items:center}
+  .wstat .btn{align-self:center}
+  .hive{padding:28px 28px 28px 20px}
+  .hx,.hx.up{grid-template-columns:124px minmax(0,1fr);gap:24px;padding-left:68px;min-height:152px}
+  .hx .cell{width:124px}
+  .hx .lbl b{font-size:28px}
+  .hx .lbl span{font-size:16px;max-width:48ch}
+  .flyer{width:58px}
+  .svc,.svc.wide,.svc.honey,.svc.dk{grid-template-columns:72px minmax(0,1fr) 44px;min-height:96px;padding:16px 22px;column-gap:20px}
+  .svc .sbee,.svc.wide .sbee{width:72px;height:72px}
+  .svc h3{font-size:24px}
+  .svc p,.svc.honey p{font-size:16px}
+  .ask{min-height:230px;padding:32px}
+  .ask h2{font-size:44px;max-width:60%}
+  .ask p{font-size:16px;max-width:52%}
+  .ask.fit .bee,.ask.fit:hover .bee{width:auto;height:92%;right:7%}
+  .det{min-height:280px}
+  .det .say{left:28px;top:66px;max-width:42%;font-size:20px}
+  .det.fit .bee,.det.fit:hover .bee{width:auto;height:90%;right:9%}
+  .form{padding:36px}
+  .form h2{font-size:44px}
+  .ashot img{aspect-ratio:16/9}
+}
+.hello img,.rklogo,.flyer{height:auto}
+#popsrc{display:none!important}
+
+/* The steps board at full colour. Every hexagon keeps its colour. The current step grows and gets a honey ring. */
+@media (min-width:1061px){
+  .hive.live .hx .cell{opacity:1;transform:scale(.9)}
+  .hive.live .hx.on .cell{transform:scale(1.08)}
+  .hx::before{content:"";position:absolute;left:0;top:0;width:100%;aspect-ratio:1/1.1547;clip-path:polygon(50% 0,100% 25%,100% 75%,50% 100%,0 75%,0 25%);background:var(--honey);transform:scale(.9);opacity:0;transition:opacity var(--slow) var(--ease),transform .5s cubic-bezier(.34,1.56,.64,1)}
+  .hive.live .hx.on::before{opacity:1;transform:scale(1.15)}
+  .hive.live .hx .lbl{transition:transform var(--slow) var(--ease)}
+  .hive.live .hx.on .lbl{transform:translateX(-50%) translateY(10px)}
+  .hive.live .hx.up.on .lbl{transform:translateX(-50%) translateY(-50px)}
+  .hive{height:624px}
+  .hx{top:65.5%!important}
+  .hx.up{top:44.2%!important}
+  .hive.live .hx .lbl span{transition:color var(--slow) var(--ease)}
+  .hive.live .hx.on .lbl span{color:var(--cream)}
+}
+/* The footer as one more honey tile, the same recipe as the hero and the form. Dark text only on yellow. */
+body{margin:0}
+footer.foot.yel{background:transparent;color:var(--black);border-top:0;margin-top:0;padding-block:0 calc(14px + env(safe-area-inset-bottom,0px))}
+footer.foot.yel::before{display:none}
+.ftile{position:relative;isolation:isolate;background:var(--honey);color:var(--black);border-radius:var(--r);padding:40px 48px 14px}
+.ftile::before{content:"";position:absolute;inset:0;z-index:-1;border-radius:inherit;background:url(img/linen-y.jpg) center/cover;mix-blend-mode:overlay;pointer-events:none}
+.yel .fgrid2{grid-template-columns:1.6fr 1fr 1fr;gap:40px;align-items:start}
+.yel .fbrand{gap:12px}
+.yel .logo{color:var(--black);font-size:28px;gap:12px}
+.yel .logo img{width:44px;height:44px}
+.yel .fbrand p{color:#3A2A08;font-size:17px;margin:0}
+.yel .fbrand .btn.dark{background:var(--black);color:var(--honey);margin-top:8px}
+.yel .fcol{gap:0}
+.yel .fcol b{display:flex;align-items:center;gap:9px;font:600 14px/1 var(--sans);letter-spacing:0;text-transform:none;color:#3A2A08;margin-bottom:10px}
+.yel .fcol b::before{content:"";width:10px;height:11px;flex:none;background:var(--black);clip-path:polygon(50% 0,100% 25%,100% 75%,50% 100%,0 75%,0 25%)}
+.yel .fcol a,.yel .fcol .flink{display:block;color:var(--black);font:600 17px/1.25 var(--sans);padding:11.5px 0;text-align:left}
+.yel .fcol a:hover,.yel .fcol .flink:hover{color:var(--black);text-decoration:underline;text-decoration-thickness:1.5px;text-underline-offset:4px}
+footer.foot.yel .fl{border-top:1.5px solid rgba(5,5,5,.2);color:#3A2A08;margin-top:22px;padding-top:6px;font-size:14px;align-items:center}
+footer.foot.yel .fl .flink{color:#3A2A08;font-weight:600}
+.yel :focus-visible{outline-color:var(--black)}
+@media (max-width:1060px){
+  .ftile{padding:32px 30px 10px}
+  .yel .fgrid2{grid-template-columns:1.3fr 1fr 1fr;gap:24px}
+  .yel .fcol a,.yel .fcol .flink{padding:12px 0;font-size:16px}
+  .yel .logo{font-size:24px}
+  .yel .logo img{width:40px;height:40px}
+}
+@media (max-width:700px){
+  .ftile{padding:28px 22px 10px}
+  .yel .fgrid2{grid-template-columns:auto 1fr;gap:26px 18px}
+  .yel .fbrand{grid-column:1/-1}
+}
+@media (max-width:520px){.yel .fl span:last-child{display:none}}
+/* The site check form on a dark tile, so the honey footer below is the only yellow at the end of the page */
+.form.fdark{background:var(--tile);color:var(--cream);box-shadow:inset 0 0 0 1px var(--line)}
+.form.fdark::before{display:none}
+.form.fdark .eyebrow{color:var(--cream)}
+.form.fdark .eyebrow::before{background:var(--honey)}
+.form.fdark h2{color:var(--cream)}
+.form.fdark p{color:var(--mute)}
+.form.fdark label{color:var(--cream)}
+.form.fdark input{border-color:#FFF6DE}
+.form.fdark input:focus{outline-color:var(--honey)}
+.form.fdark :focus-visible{outline-color:var(--honey)}
+.form.fdark .btn.dark{background:var(--honey);color:var(--black)}
+.form.fdark .ferr{color:#FFB8A6}
+.form.fdark input[aria-invalid=true]{border-color:#FF9C85;box-shadow:inset 0 0 0 1.5px #FF9C85}
+.form.fdark .tlink{color:var(--cream)}
+.form.fdark .done{color:var(--cream)}
+/* Bees do their job. The canvas takes the same classes as the still, so it sits exactly over it. */
+.clipcv{opacity:0;pointer-events:none;transition:opacity .2s linear,transform .55s cubic-bezier(.34,1.56,.64,1)}
+.clipcv.on{opacity:1;transition:opacity .12s linear,transform .55s cubic-bezier(.34,1.56,.64,1)}
+.clipcv.clipabs{position:absolute;max-width:none}
+.clipcv.cliproom,.clipcv.cliproom.on{position:absolute;max-width:none;transition:opacity .16s linear}
+img.clipoff{opacity:0}
+.clips .hello img,.clips .hello:hover img{animation:none}
+.clipvid{position:absolute;object-fit:cover;opacity:0;pointer-events:none;transition:opacity .5s linear}
+.clipvid.on{opacity:1;transition:opacity .25s linear}
+/* on laptops the words slide up over the bottom of a tile, so the bee hops up to stay in view while it performs */
+@media (min-width:1061px) and (hover:hover){
+  .hgrid .crew:hover .bee,.hgrid .crew:focus-visible .bee{transform:translateX(-50%) translateY(calc(-1 * var(--lift,0px)))}
+}
+/* A black clay London stands along the bottom of the honey footer, and the small print sits on its ground.
+   Cream text is only ever on the dark ground, never on the yellow. */
+.ftile{--fx:48px;--fb:14px;overflow:hidden}
+.sky{margin:4px calc(-1 * var(--fx)) 0;line-height:0;pointer-events:none}
+.sky img{display:block;width:min(100%,640px);height:auto;margin:0 0 -1px auto}
+footer.foot.yel .fl{margin:0 calc(-1 * var(--fx)) calc(-1 * var(--fb));padding:8px var(--fx) calc(var(--fb) - 2px);border-top:0;background:#1F1D1B;color:var(--cream)}
+footer.foot.yel .fl .flink{color:var(--cream)}
+.ftile .fl :focus-visible{outline-color:var(--cream)}
+@media (min-width:1061px){.sky{margin-top:-28px}}
+@media (max-width:1060px){.ftile{--fx:30px;--fb:10px}}
+@media (max-width:700px){.ftile{--fx:22px;--fb:10px}.sky img{width:100%}}
+/* Flying Honey. Two wing-beat frames and a spin, as one small strip laid exactly over her picture. */
+.flyer>img{display:block;width:100%;height:auto}
+.spr{position:absolute;left:0;top:0;width:102.0%;height:101.5%;background:0 0/1900% 100% no-repeat;opacity:0;pointer-events:none}
+.spron>.spr{opacity:1}
+.flyer.spron>img,.logo.spron>img{opacity:0}
+/* Honey says thank you once the site check form has been sent */
+.thx{display:none}
+.form.sent .thx{display:block;position:relative;align-self:center;width:min(70%,280px);margin-top:auto}
+.thx img{display:block;width:100%;height:auto}
+.form.sent>p:not(.done){display:none}
+.form.sent .done{text-align:center;align-self:center;max-width:34ch;margin-bottom:auto}
+</style>
+</head>
+<body>
+<a class="skip" href="#top">Skip to content</a>
+<header class="nav">
+  <div class="in">
+    <a class="logo" href="#top"><img src="img/u-honey.webp" alt="" width="640" height="600">digital honeybee</a>
+    <nav class="links" aria-label="Main"><a href="#work">Our work</a><a href="#how">How it works</a><a href="#questions">Questions</a><a class="btn mag" href="#check"><span class="lg">Get your free site check</span><span class="sh2">Site check</span></a></nav>
+  </div>
+</header>
+
+<main id="top">
+  <section class="hero">
+    <div class="in">
+      <div class="hgrid">
+        <div class="t lead">
+          <div class="hello"><img src="img/u-wave2.webp" alt="Honey the bee waving" width="640" height="600" data-clip="wave"><span class="hi">Hi, I’m Honey</span></div>
+          <span class="kick">Website design studio · London</span>
+          <h1>We design and build websites that <em>stand out.</em></h1>
+          <p>For businesses that have outgrown their current site. One small team designs and builds the new one, then looks after it every month.</p>
+          <div class="row"><a class="btn dark mag" href="#check">Get your free site check<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a><small><span class="od">Five simple steps, starting with a free site check. Pick any bee for more.</span><span class="om">Five simple steps, starting with a free site check. Swipe to meet the bees.</span></small></div>
+        </div>
+        <div class="crewrow" id="crewRow">
+        <a class="t glass crew fit" href="#check" data-pop="check" aria-describedby="cd0" style="--c:var(--check)"><span class="pill"><b>1</b> Site check</span><span class="nxt" aria-hidden="true">More</span><img class="bee b-check" src="img/u-detective.webp" alt="" width="960" height="900" data-clip="detective"><div class="meet"><b>Step 1 · Site check</b><span id="cd0" aria-hidden="true">We find what’s holding your current site back. Free, with no obligation.</span></div></a>
+        <a class="t glass crew fit" href="#how" data-pop="design" aria-describedby="cd1" style="--c:var(--design)"><span class="pill"><b>2</b> Design</span><span class="nxt" aria-hidden="true">More</span><img class="bee b-design" src="img/u-architect.webp" alt="" width="960" height="900" data-clip="architect"><div class="meet"><b>Step 2 · Design</b><span id="cd1" aria-hidden="true">We plan every page around your customers, then design it.</span></div></a>
+        <a class="t glass crew fit" href="#how" data-pop="build" aria-describedby="cd2" style="--c:var(--build)"><span class="pill"><b>3</b> Build</span><span class="nxt" aria-hidden="true">More</span><img class="bee b-build" src="img/u-fitter.webp" alt="" width="960" height="900" data-clip="fitter"><div class="meet"><b>Step 3 · Build</b><span id="cd2" aria-hidden="true">We build every page by hand, so it’s fast on any phone.</span></div></a>
+        <a class="t glass crew fit" href="#how" data-pop="launch" aria-describedby="cd3" style="--c:var(--launch)"><span class="pill"><b>4</b> Launch</span><span class="nxt" aria-hidden="true">More</span><img class="bee b-launch" src="img/u-ribbon.webp" alt="" width="960" height="900" data-clip="ribbon"><div class="meet"><b>Step 4 · Launch</b><span id="cd3" aria-hidden="true">We test everything, then switch your new site on.</span></div></a>
+        <a class="t glass crew fit" href="#how" data-pop="care" aria-describedby="cd4" style="--c:var(--care)"><span class="pill"><b>5</b> Support</span><img class="bee b-care" src="img/u-florist.webp" alt="" width="960" height="900" data-clip="florist"><div class="meet"><b>Step 5 · Support</b><span id="cd4" aria-hidden="true">We look after your site every month once it’s live.</span></div></a>
+        <a class="t glass crew fit" href="#questions" data-pop="ask" aria-describedby="cd5" style="--c:var(--ask)"><span class="pill">Questions?</span><img class="bee b-ask" src="img/u-point.webp" alt="" width="700" height="648" data-clip="point2" data-room="0.02,0.03,0.12,0.01"><div class="meet"><b>Questions</b><span id="cd5" aria-hidden="true">Ask us anything. We answer plainly.</span></div></a>
+        </div>
+        <div class="cdots" id="crewDots" aria-hidden="true"><i class="on"></i><i></i><i></i><i></i><i></i><i></i></div>
+      </div>
+    </div>
+  </section>
+
+  <div class="in"><div class="band" aria-hidden="true">
+    <div class="tickw"><div class="tick"><span>Design<i></i>Site check<i></i>Build<i></i>Launch<i></i><em>Support</em><i></i>Websites built by hand in London<i></i></span><span>Design<i></i>Site check<i></i>Build<i></i>Launch<i></i><em>Support</em><i></i>Websites built by hand in London<i></i></span></div></div>
+  </div></div>
+
+  <section id="work">
+    <div class="in">
+      <div class="sh rv"><div><h2>Built for brands with <em>personality.</em></h2></div><p>Every site is designed from scratch around the business and the way its customers buy.</p></div>
+      <div class="wgrid">
+        <div class="t case dk rv" data-pop="lyck">
+          <div class="browser">
+            <div class="shot"><img loading="lazy" decoding="async" src="img/lyck-full.webp" width="1280" height="587" alt="The Lyck homepage we designed and built"><video class="hv" src="img/lyck-luna.mp4" muted playsinline preload="none" aria-hidden="true"></video>
+            </div></div>
+          <ul class="feats"><li>Designed from scratch</li><li>Online shop built in</li><li>Size finder for customers</li><li>Their own photography, front and centre</li></ul>
+          <div class="cap"><div><b>Lyck</b><span>Luxury leather wear for dogs</span></div><button class="go" type="button" data-pop="lyck">See the project<span class="vh">, Lyck</span></button></div>
+        </div>
+        <figure class="t quote dk rv" data-pop="lyck"><blockquote>“It reflects Lyck in the most perfect way. Luxury, fun, playful and desirable, which is everything we wanted.”</blockquote><cite>Serena, Lyck</cite></figure>
+        <figure class="t quote dk rv" data-pop="lyck"><blockquote>“It really is WOW! I just love it, and thank you both so much for all your patience.”</blockquote><cite>Lynne, founder of Lyck</cite></figure>
+        <div class="t rkcard rv" data-pop="rk9">
+          <div class="browser rkshot"><div class="shot"><img loading="lazy" decoding="async" src="img/rk9-live.webp" width="1400" height="640" alt="The new RK9 North West homepage we designed and built"></div></div>
+          <div class="rkl"><span class="pill soonpill">Launching soon</span><img loading="lazy" decoding="async" class="rklogo" src="img/rk9-shield.webp" alt="RK9 North West logo" width="248" height="260"><b>RK9 North West</b><p>A bold new website for a security and enforcement company covering Manchester and the North West.</p>
+            <ul class="feats"><li>Designed from scratch</li><li>Out of hours number always in view</li><li>Quote requests on every page</li><li>A jobs page for new recruits</li></ul>
+            <div class="rkbtns"><button class="go" type="button" data-pop="rk9">See the project<span class="vh">, RK9 North West</span></button><a class="go2" href="https://rk9-website.digitalhoneybee.workers.dev" target="_blank" rel="noopener">Preview the site ↗</a></div></div>
+        </div>
+        <div class="t wstat rv"><div><b>Your site could be next.</b><span>It starts with a free look at the one you have now.</span></div><a class="btn dark mag" href="#check">Get your free site check</a></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="how">
+    <div class="in">
+      <div class="sh rv"><div><span class="eyebrow">How it works</span><h2>From first look to launch, <em>in five clear steps.</em></h2></div><p>One team handles everything, so nothing gets lost along the way. Most websites go live in about five weeks. Tap any step for the detail.</p></div>
+      <div class="pin" id="hivePin"><div class="hive rv" id="hiveMap">
+        <svg class="path" viewBox="0 0 1000 580" preserveAspectRatio="none" aria-hidden="true"><path id="flight" d="M100 365 C 180 365, 200 232, 300 232 S 420 365, 500 365 S 620 232, 700 232 S 820 365, 900 365" fill="none" stroke="#F2B32B" stroke-width="2.5" stroke-dasharray="2 12" stroke-linecap="round" vector-effect="non-scaling-stroke"/><path id="trail" class="trail" d="M100 365 C 180 365, 200 232, 300 232 S 420 365, 500 365 S 620 232, 700 232 S 820 365, 900 365" fill="none" stroke-linecap="round"/></svg>
+        <div class="hx" data-pop="check" role="button" tabindex="0" aria-describedby="hd0" style="left:10%;top:62.9%;--c:var(--check)"><div class="cell glass"><span class="n">1</span><img loading="lazy" decoding="async" class="bee b-check" src="img/u-detective.webp" alt="" width="960" height="900" data-clip="detective"></div><div class="lbl"><b>Site check</b><span id="hd0" aria-hidden="true">A free review of your current site, with clear priorities.</span></div></div>
+        <div class="hx up" data-pop="design" role="button" tabindex="0" aria-describedby="hd1" style="left:30%;top:40%;--c:var(--design)"><div class="cell glass"><span class="n">2</span><img loading="lazy" decoding="async" class="bee b-design" src="img/u-architect.webp" alt="" width="960" height="900" data-clip="architect"></div><div class="lbl"><b>Design</b><span id="hd1" aria-hidden="true">Pages planned around your customers, then designed in your brand.</span></div></div>
+        <div class="hx" data-pop="build" role="button" tabindex="0" aria-describedby="hd2" style="left:50%;top:62.9%;--c:var(--build)"><div class="cell glass"><span class="n">3</span><img loading="lazy" decoding="async" class="bee b-build" src="img/u-fitter.webp" alt="" width="960" height="900" data-clip="fitter"></div><div class="lbl"><b>Build</b><span id="hd2" aria-hidden="true">Hand built to load fast on every screen size.</span></div></div>
+        <div class="hx up" data-pop="launch" role="button" tabindex="0" aria-describedby="hd3" style="left:70%;top:40%;--c:var(--launch)"><div class="cell glass"><span class="n">4</span><img loading="lazy" decoding="async" class="bee b-launch" src="img/u-ribbon.webp" alt="" width="960" height="900" data-clip="ribbon"></div><div class="lbl"><b>Launch</b><span id="hd3" aria-hidden="true">Fully tested, then switched on together.</span></div></div>
+        <div class="hx" data-pop="care" role="button" tabindex="0" aria-describedby="hd4" style="left:90%;top:62.9%;--c:var(--care)"><div class="cell glass"><span class="n">5</span><img loading="lazy" decoding="async" class="bee b-care" src="img/u-florist.webp" alt="" width="960" height="900" data-clip="florist"></div><div class="lbl"><b>Support</b><span id="hd4" aria-hidden="true">Monthly updates and changes, handled for you.</span></div></div>
+        <span class="flyer" id="flyer"><img src="img/u-honey.webp" alt="" width="640" height="600"><i class="spr" aria-hidden="true"></i></span><span class="htag" id="htag"></span>
+        <span class="hivenote">Typically five weeks, start to finish</span>
+      </div></div>
+    </div>
+  </section>
+
+  <section>
+    <div class="in">
+      <div class="sh rv"><div><span class="eyebrow">What you get</span><h2>Everything in <em>one place.</em></h2></div><p>We handle all of it, so you deal with one team instead of juggling a designer and a developer.</p></div>
+      <div class="sgrid">
+        <div class="t svc wide honey rv" data-pop="s-design"><img class="sbee" loading="lazy" decoding="async" src="img/s-design2.webp" width="560" height="386" alt="" data-clip="architect" data-fit="-0.0169,-0.3846,1.0169,1.3846"><h3>Designed from scratch</h3><p>Your site is drawn around your brand and the way your customers think.</p><button class="more" type="button" data-pop="s-design">More<span class="vh"> about Designed from scratch</span></button></div>
+        <div class="t svc dk rv" data-pop="s-google"><img class="sbee" loading="lazy" decoding="async" src="img/s-words.webp" width="420" height="406" alt="" data-clip="writer" data-room="0.016,0.017,0.044,0.015"><h3>Words written for you</h3><p>We write every page in your voice, so you never face a blank one.</p><button class="more" type="button" data-pop="s-google">More<span class="vh"> about Words written for you</span></button></div>
+        <div class="t svc dk rv" data-pop="s-phone"><img class="sbee" loading="lazy" decoding="async" src="img/s-phone.webp" width="420" height="358" alt="" data-clip="phone" data-room="0.095,0.097,0.011,0.145"><h3>Looks great on phones</h3><p>Most visitors are on a phone, so every page is made to work there.</p><button class="more" type="button" data-pop="s-phone">More<span class="vh"> about Looks great on phones</span></button></div>
+        <div class="t svc dk rv" data-pop="s-fast"><img class="sbee" loading="lazy" decoding="async" src="img/s-fast.webp" width="420" height="415" alt="" data-clip="solicitor" data-fit="-0.0009,0.0008,1.0006,1.0000"><h3>Fast and secure</h3><p>Quick to load, and kept up to date every month.</p><button class="more" type="button" data-pop="s-fast">More<span class="vh"> about Fast and secure</span></button></div>
+        <div class="t svc dk rv" data-pop="care"><img class="sbee" loading="lazy" decoding="async" src="img/s-care.webp" width="410" height="420" alt="" data-clip="florist" data-fit="-0.0842,-0.0724,1.1730,1.0735"><h3>Monthly support</h3><p>Security updates and a round of changes, every month.</p><button class="more" type="button" data-pop="care">More<span class="vh"> about Monthly support</span></button></div>
+        <div class="t svc wide dk rv" data-pop="s-enq"><img class="sbee" loading="lazy" decoding="async" src="img/s-enq.webp" width="560" height="353" alt="" data-clip="enquiries" data-room="0.137,0.333,0.013,0.019"><h3>Built to bring enquiries</h3><p>Clear buttons and simple forms that guide people to get in touch.</p><button class="more" type="button" data-pop="s-enq">More<span class="vh"> about Built to bring enquiries</span></button></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="about">
+    <div class="in">
+      <div class="agrid">
+        <div class="atext rv"><span class="eyebrow">Who we are</span><h2>One small team, start to finish.</h2><p>We’re a small website studio in London. The people who design your site are the same people who build it and look after it every month.</p><p>You talk to us directly, in plain English, and nothing gets passed around.</p></div>
+        <div class="t ashot rv"><img loading="lazy" decoding="async" src="img/team.webp" width="1200" height="926" alt="Four bees building a web page together. One fits the header, one paints the headline, one carries a photo and one checks the plan." data-video="team-v"></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="questions">
+    <div class="in">
+      <div class="fgrid">
+        <div class="t ask glass fit rv" style="--c:var(--ask)"><h2 style="margin-top:14px">Questions? <em>Honey’s got you.</em></h2><p>Honey is our head bee. Here’s what people ask her most, answered plainly.</p><img loading="lazy" decoding="async" class="bee b-ask" src="img/u-pot.webp" alt="Honey the bee holding a pot of honey" width="700" height="645" data-clip="honeypot"></div>
+        <div class="faq rv">
+          <details open><summary>How long does a new website take?<i>+</i></summary><div class="ans"><p>About five weeks from the first sketch to launch day. You’ll get a clear plan with dates before we start.</p></div></details>
+          <details><summary>Do you write the words too?<i>+</i></summary><div class="ans"><p>Yes. We write the copy for every page, so it sounds like you and reads clearly.</p></div></details>
+          <details><summary>Do I need to know anything technical?<i>+</i></summary><div class="ans"><p>Not a thing. We handle the build and the launch, and explain anything you want to know in plain English.</p></div></details>
+          <details><summary>What happens after launch?<i>+</i></summary><div class="ans"><p>We look after your site every month, with security updates and a round of changes. You also get a short report on how it’s doing.</p></div></details>
+          <details><summary>What’s the free site check?<i>+</i></summary><div class="ans"><p>We look over your current website and send you an easy to read summary of what to fix first. No obligation.</p></div></details>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="check">
+    <div class="in">
+      <div class="cgrid">
+        <div class="t det glass fit rv" style="--c:var(--check)"><span class="pill">Site check</span><div class="say">Send us your site. We’ll find what’s holding it back.</div><img loading="lazy" decoding="async" class="bee b-check" src="img/u-detective.webp" alt="The Detective bee" width="960" height="900" data-clip="detective"></div>
+        <div class="t form fdark rv" id="formTile">
+          <span class="eyebrow">Free site check</span>
+          <h2>Find out how hard your website <em>is working.</em></h2>
+          <p>Pop your website address in below. We’ll take a look and email you an honest summary of what’s working and what to fix first.</p>
+          <form id="checkForm" novalidate>
+            <label class="full" for="fSite">Your website<input id="fSite" name="site" inputmode="url" autocomplete="url" autocapitalize="none" spellcheck="false" placeholder="yourbusiness.co.uk" required aria-describedby="formErr"></label>
+            <label class="full" for="fEmail">Where should we send your summary?<input id="fEmail" name="email" type="email" autocomplete="email" autocapitalize="none" spellcheck="false" placeholder="you@yourbusiness.co.uk" required aria-describedby="formErr"></label>
+            <p class="ferr full" id="formErr" role="alert"></p>
+            <button class="btn dark mag" type="submit">Send my site check</button>
+            <p class="fnote full">We use your details to check your site and email your summary. <button type="button" class="tlink" data-pop="privacy">How we look after them</button></p>
+          </form>
+          <div class="thx" aria-hidden="true"><img loading="lazy" decoding="async" src="img/u-thanks.webp" alt="" width="750" height="630" data-clip="thanks" data-room="0.0861,0.3145,0.177,0.1892"></div>
+          <p class="done" id="formDone" tabindex="-1"></p>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="foot yel">
+  <div class="in">
+    <div class="ftile">
+      <div class="fgrid2">
+        <div class="fbrand"><a class="logo" href="#top"><img loading="lazy" decoding="async" src="img/u-honey.webp" alt="" width="640" height="600">digital honeybee</a><p>Websites built by hand in London.</p><a class="btn dark mag" href="#check">Get your free site check</a></div>
+        <nav class="fcol" aria-label="Footer"><b>Explore</b><a href="#work">Our work</a><a href="#how">How it works</a><a href="#questions">Questions</a><a href="#check">Free site check</a></nav>
+        <div class="fcol"><b>What we do</b><button type="button" class="flink" data-pop="s-design">Website design</button><button type="button" class="flink" data-pop="build">Website builds</button><button type="button" class="flink" data-pop="s-google">Words written for you</button><button type="button" class="flink" data-pop="care">Monthly support</button></div>
+      </div>
+      <div class="sky" aria-hidden="true"><img loading="lazy" decoding="async" src="img/sky.webp" alt="" width="1600" height="504"></div>
+      <div class="fl"><span>© 2026 Digital Honeybee</span><button type="button" class="flink" data-pop="privacy">Privacy</button><span>Made in London</span></div>
+    </div>
+  </div>
+</footer>
+
+<!-- the words for every pop-out, kept in the page so search engines can read them -->
+<div id="popsrc" hidden>
+  <div class="ps" data-k="design" data-c="design"><p class="e">Step 2 · Design</p><h3>We design it <em>around your customers.</em></h3><p class="l">Every page is planned around your customers before anything gets built.</p><ul><li>We learn how your business works and who buys from you</li><li>We sketch each page so the important things come first</li><li>Then we design it in your colours and style, from scratch</li><li>You see the design and we shape it with you before the build starts</li></ul></div>
+  <div class="ps" data-k="check" data-c="check"><p class="e">Step 1 · Site check</p><h3>We check your <em>current site.</em></h3><p class="l">A free look at your current website, with a clear summary of what to fix first.</p><ul><li>How quickly your pages load</li><li>How your site looks and works on a phone</li><li>Whether Google can find you for the right searches</li><li>Whether visitors can see clearly how to get in touch</li><li>No cost and no obligation</li></ul></div>
+  <div class="ps" data-k="build" data-c="build"><p class="e">Step 3 · Build</p><h3>We build it <em>by hand.</em></h3><p class="l">Your new site is built by hand, page by page.</p><ul><li>Fast to load, so people don’t give up and leave</li><li>Works properly on every screen size</li><li>Set up so Google can read every page</li><li>Contact forms that land straight in your inbox</li></ul></div>
+  <div class="ps" data-k="launch" data-c="launch"><p class="e">Step 4 · Launch</p><h3>We <em>switch it on.</em></h3><p class="l">We test everything, then switch your new site on.</p><ul><li>Every page checked on phones and computers</li><li>Your web address connected to the new site</li><li>We check it all again once it’s live</li><li>From then on, we look after it every month</li></ul></div>
+  <div class="ps" data-k="care" data-c="care"><p class="e">Step 5 · Support</p><h3>We <em>look after it.</em></h3><p class="l">Once you’re live, we look after your site every month.</p><ul><li>Security updates, so your site stays safe</li><li>A round of changes each month, sent as one simple list</li><li>A short report on how your site is doing</li><li>One team to talk to, who already knows your site</li></ul></div>
+  <div class="ps" data-k="ask" data-c="ask"><p class="e">Questions</p><h3>Ask us <em>anything.</em></h3><p class="l">Here are the questions people ask us most. Have a look below.</p><ul><li>How long a new website takes</li><li>Whether we write the words for you</li><li>What happens after launch</li><li>Whether you need to know anything technical</li></ul><div class="a"><a class="btn" href="#questions" data-close>See the questions</a></div></div>
+  <div class="ps" data-k="privacy" data-c="ask"><p class="e">Privacy</p><h3>How we look after <em>your details.</em></h3><p class="l">When you send the site check form, we receive your website address and your email address. We use them to check your site and email you the summary.</p><ul><li>To see or delete what we hold, reply to our email and ask</li><li>A full privacy notice will be added when the site goes live</li></ul><div class="a"><a class="btn" href="#check" data-close>Back to the form</a></div></div>
+  <div class="ps" data-k="lyck" data-bg="#FAF7EE" data-img="img/lyck-full.webp"><p class="e">Our work · Lyck</p><h3>A luxury shop for <em>stylish dogs.</em></h3><p class="l">Lyck sells luxury leather harnesses and collars for dogs, and the leads to go with them. Their new website is live at lyckdog.com.</p><ul><li>Designed from scratch around their brand</li><li>A full online shop, with a size finder to help customers choose</li><li>Their own photography given room to shine</li><li>“It reflects Lyck in the most perfect way.” Serena, Lyck</li></ul><div class="a"><a class="btn" href="https://lyckdog.com" target="_blank" rel="noopener">Visit lyckdog.com ↗</a></div></div>
+  <div class="ps" data-k="rk9" data-bg="#090D16" data-img="img/rk9-live.webp"><p class="e">Our work · RK9 North West</p><h3>Security that <em>looks the part.</em></h3><p class="l">RK9 North West provide security and enforcement across Manchester and the North West. Their new website launches soon.</p><ul><li>Designed from scratch around their brand</li><li>The out of hours number always in view</li><li>Quote requests one tap away on every page</li><li>A jobs page to help them recruit</li></ul><div class="a"><a class="btn" href="https://rk9-website.digitalhoneybee.workers.dev" target="_blank" rel="noopener">Preview the site ↗</a></div></div>
+  <div class="ps" data-k="s-design" data-bee="u-design2" data-bw="0.86" data-icon="pen"><p class="e">What you get</p><h3>Designed <em>from scratch.</em></h3><p class="l">We never use templates. Your site starts with a blank page and your business.</p><ul><li>A look made to fit your brand</li><li>Pages planned around what your customers need to see</li><li>You see the design before anything is built</li><li>We shape it with you until it feels right</li></ul></div>
+  <div class="ps" data-k="s-google" data-bee="u-svc-words" data-bw="0.82" data-icon="search"><p class="e">What you get</p><h3>Words written <em>for you.</em></h3><p class="l">Most people dread writing their own website. You tell us about your business and we write every page.</p><ul><li>A short chat about your business and your customers</li><li>Every page written in your voice</li><li>Clear headings so people find what they need fast</li><li>As much or as little back and forth as you need</li></ul></div>
+  <div class="ps" data-k="s-phone" data-bee="u-svc-phone" data-bw="0.92" data-icon="phone"><p class="e">What you get</p><h3>Looks great <em>on phones.</em></h3><p class="l">Most people will visit your site on their phone, so that’s where we start.</p><ul><li>Easy to read without zooming in</li><li>Buttons big enough to tap</li><li>Pages that fit the screen, with no scrolling sideways</li><li>Your phone number one tap away for customers</li></ul></div>
+  <div class="ps" data-k="s-fast" data-bee="u-svc-fast" data-bw="0.66" data-icon="shield"><p class="e">What you get</p><h3>Fast and <em>secure.</em></h3><p class="l">A slow website loses customers before they’ve seen anything.</p><ul><li>Pages that load quickly, even on mobile data</li><li>Security updates every month</li><li>A secure padlock in the address bar</li><li>Images sized properly, so nothing drags</li></ul></div>
+  <div class="ps" data-k="s-enq" data-bee="u-svc-enq" data-bw="0.95" data-icon="mail"><p class="e">What you get</p><h3>Built to bring <em>enquiries.</em></h3><p class="l">A good looking site still has to make people get in touch.</p><ul><li>Clear buttons on every page</li><li>Simple forms that go straight to your inbox</li><li>Your phone number and email easy to find</li><li>A clear next step at the end of every page</li></ul></div>
+</div>
+
+<div class="pop" id="pop" role="dialog" aria-modal="true" aria-labelledby="popT" aria-hidden="true">
+  <div class="scrim" data-close></div>
+  <div class="card" id="popCard">
+    <button class="x" data-close aria-label="Close">×</button>
+    <div class="art" id="popArt"></div>
+    <div class="txt"><div class="stepnav" id="popN" hidden></div><span class="eyebrow" id="popE"></span><h3 id="popT"></h3><p class="lede" id="popL"></p><ul id="popU"></ul><div class="acts" id="popA"></div></div>
+  </div>
+</div>
+
+<script>
+(function(){
+  var RM=matchMedia('(prefers-reduced-motion: reduce)').matches;
+  /* sections rise gently as they arrive; they are never hidden */
+  if(!RM&&'IntersectionObserver' in window){
+    var vh=innerHeight;
+    var io=new IntersectionObserver(function(es){es.forEach(function(x){if(x.isIntersecting){x.target.classList.add('go');io.unobserve(x.target);}});},{rootMargin:'0px 0px -6% 0px'});
+    document.querySelectorAll('.rv').forEach(function(e){if(e.getBoundingClientRect().top>vh)io.observe(e);});
+  }
+  /* magnetic buttons */
+  if(!RM&&matchMedia('(pointer:fine)').matches){
+    document.querySelectorAll('.mag').forEach(function(b){
+      b.addEventListener('pointermove',function(e){var r=b.getBoundingClientRect();b.style.transform='translate('+((e.clientX-r.left-r.width/2)*.18)+'px,'+((e.clientY-r.top-r.height/2)*.3)+'px)';});
+      b.addEventListener('pointerleave',function(){b.style.transform='';});
+    });
+  }
+  /* Honey flies along the path as the section passes through the screen. No pinning, so it never holds you up.
+     She slows down and lands on each step, leaving a honey trail behind her. */
+  var map=document.getElementById('hiveMap'),svg=map.querySelector('svg.path'),path=document.getElementById('flight'),trail=document.getElementById('trail'),fly=document.getElementById('flyer'),tag=document.getElementById('htag');
+  var D0=path.getAttribute('d'),VB0=svg.getAttribute('viewBox');
+  var hxs=[].slice.call(map.querySelectorAll('.hx')),bars=[].slice.call(document.querySelectorAll('#hprog b'));
+  var N=hxs.length,names=hxs.map(function(x){return x.querySelector('.lbl b').textContent;});
+  var L=0,nodes=[],ys=[],V=false,active=false,phone=matchMedia('(max-width:1060px)'),lastW=-1,lastAct=0,vis=false;
+  var cur=0,target=0,lastOn=-1,running=false,mouse=null,fx=null,fy=null,lastFx=0;
+  function ease(f){f=Math.max(0,Math.min(1,(f-.35)/.65));return f*f*(3-2*f);}
+  function setOn(on){if(on!==lastOn){lastOn=on;hxs.forEach(function(x,j){x.classList.toggle('on',j===on);x.classList.toggle('seen',j<=on);});tag.innerHTML='Step '+(on+1)+' · <b>'+names[on]+'</b>';tag.style.setProperty('--c',getComputedStyle(hxs[on]).getPropertyValue('--c'));}}
+  /* work out the route. Desktop: the drawn arcs. Phones: a rail down the left, measured from where the steps really sit. */
+  function layout(){
+    active=getComputedStyle(fly).display!=='none';V=active&&phone.matches;
+    map.classList.toggle('live',active);
+    if(!active)return;
+    var d=D0;
+    if(V){
+      var r=map.getBoundingClientRect(),lx=0;ys=[];
+      hxs.forEach(function(x,j){var c=x.querySelector('.cell').getBoundingClientRect();ys.push(c.top+c.height/2-r.top);if(!j)lx=Math.round(x.getBoundingClientRect().left-r.left+parseFloat(getComputedStyle(x).paddingLeft)/2-1);});
+      svg.setAttribute('viewBox','0 0 '+r.width+' '+r.height);
+      var acc=0;nodes=[0];d='M'+lx+' '+ys[0];
+      for(var i=1;i<N;i++){var y0=ys[i-1],y1=ys[i],w=(i%2?9:-9),seg='C'+(lx+w)+' '+(y0+(y1-y0)*.35)+','+(lx+w)+' '+(y1-(y1-y0)*.35)+','+lx+' '+y1;
+        path.setAttribute('d','M'+lx+' '+y0+seg);acc+=path.getTotalLength();nodes.push(acc);d+=seg;}
+    }else svg.setAttribute('viewBox',VB0);
+    path.setAttribute('d',d);trail.setAttribute('d',d);L=path.getTotalLength();
+    if(!V){nodes=[];for(var j=0;j<N;j++)nodes.push(L*j/(N-1));}
+    trail.style.strokeDasharray=L;fx=fy=null;lastOn=-1;
+  }
+  function draw(k){
+    var i=Math.max(0,Math.min(N-2,Math.floor(k))),f=ease(k-i),len=nodes[i]+(nodes[i+1]-nodes[i])*f;
+    bars.forEach(function(b,j){b.style.setProperty('--p',Math.max(0,Math.min(1,k-j+1)));});
+    trail.style.strokeDashoffset=L-len;
+    var r=map.getBoundingClientRect(),tx,ty,pt;
+    if(V){pt=path.getPointAtLength(len);tx=pt.x-fly.offsetWidth/2;ty=pt.y-fly.offsetHeight/2;setOn(Math.round(i+f));}
+    else{
+      var sx=r.width/1000,sy=r.height/580,hh=r.width*.16*1.1547/2;
+      if(mouse){
+        /* follow the cursor, and light up whichever step it is nearest */
+        tx=mouse[0]-34;ty=mouse[1]-92;
+        var best=0,bd=1e9;hxs.forEach(function(x,j){var c=x.querySelector('.cell').getBoundingClientRect(),dx=c.left+c.width/2-r.left-mouse[0],dy=c.top+c.height/2-r.top-mouse[1],dd=dx*dx+dy*dy;if(dd<bd){bd=dd;best=j;}});
+        setOn(best);
+      }else{pt=path.getPointAtLength(len);tx=pt.x*sx-39;ty=pt.y*sy-hh-46;setOn(Math.round(i+f));}
+    }
+    if(fx===null){fx=tx;fy=ty;}
+    fx+=(tx-fx)*(mouse?.14:.3);fy+=(ty-fy)*(mouse?.14:.3);
+    var vx=fx-lastFx;lastFx=fx;
+    var moving=Math.abs(tx-fx)+Math.abs(ty-fy)>2,now=performance.now();
+    if(moving||mouse)lastAct=now;
+    /* she settles a moment after you stop, so nothing on the page moves for ever */
+    var bob=moving?Math.sin(now/60)*2.5:Math.sin(now/500)*3*Math.max(0,1-(now-lastAct)/2600);
+    fly.style.transform='translate('+fx+'px,'+(fy+bob)+'px) rotate('+Math.max(-16,Math.min(16,vx*1.4))+'deg)';if(window.__fly)window.__fly(moving||!!mouse,now);
+    tag.style.transform='translate('+(fx+74)+'px,'+(fy+bob+8)+'px)';
+  }
+  function want(){
+    var r=map.getBoundingClientRect(),vh=innerHeight;
+    if(V){var y=vh*.42-r.top;if(y<=ys[0])return 0;for(var i=0;i<N-1;i++){if(y<ys[i+1])return i+(y-ys[i])/(ys[i+1]-ys[i]);}return N-1;}
+    var p=(vh*.85-r.top)/(r.height+vh*.25);return Math.max(0,Math.min(1,p))*(N-1);
+  }
+  function loop(){cur+=(target-cur)*.12;draw(cur);if(running&&active&&(performance.now()-lastAct<3000||Math.abs(target-cur)>.002))requestAnimationFrame(loop);else running=false;}
+  function wake(){lastAct=performance.now();if(active&&vis&&!running){running=true;requestAnimationFrame(loop);}}
+  function refresh(){
+    lastW=innerWidth;layout();if(!active)return;
+    if(RM){target=cur=N-1;draw(cur);return;}
+    target=cur=want();draw(cur);
+    var r=map.getBoundingClientRect();if(r.bottom>0&&r.top<innerHeight){vis=true;wake();}
+  }
+  refresh();
+  if(!RM){
+    addEventListener('scroll',function(){if(active){target=want();wake();}},{passive:true});
+    if(matchMedia('(pointer:fine)').matches){
+      map.addEventListener('pointermove',function(e){if(!active||V)return;var r=map.getBoundingClientRect();mouse=[e.clientX-r.left,e.clientY-r.top];wake();});
+      map.addEventListener('pointerleave',function(){mouse=null;lastOn=-1;});
+    }
+    if('IntersectionObserver' in window)new IntersectionObserver(function(es){es.forEach(function(e){vis=e.isIntersecting;if(vis)wake();else running=false;});}).observe(map);
+    else{vis=true;wake();}
+  }
+  /* phones fire resize when the address bar hides, so only re-measure when the width really changes */
+  var rz;addEventListener('resize',function(){if(innerWidth===lastW){if(active)draw(cur);return;}clearTimeout(rz);rz=setTimeout(refresh,120);});
+  addEventListener('load',refresh);if(document.fonts&&document.fonts.ready)document.fonts.ready.then(refresh);
+  /* The swipe row of bees on phones: dots show where you are */
+  var crow=document.getElementById('crewRow'),cdots=[].slice.call(document.querySelectorAll('#crewDots i'));
+  if(crow&&cdots.length){
+    var ctick=false;
+    function cupd(){ctick=false;var cs=crow.children,rl=crow.getBoundingClientRect().left,best=0,bd=1e9;for(var i=0;i<cs.length;i++){var dd=Math.abs(cs[i].getBoundingClientRect().left-rl-20);if(dd<bd){bd=dd;best=i;}}
+      if(crow.scrollLeft+crow.clientWidth>=crow.scrollWidth-6)best=cs.length-1;
+      cdots.forEach(function(x,j){x.classList.toggle('on',j===best);});}
+    crow.addEventListener('scroll',function(){if(!ctick){ctick=true;requestAnimationFrame(cupd);}},{passive:true});
+  }
+  /* The band slides as you scroll, and rests when you stop */
+  var tk=document.querySelector('.tick');
+  if(tk&&!RM){var tq=false;addEventListener('scroll',function(){if(tq)return;tq=true;requestAnimationFrame(function(){tq=false;var half=tk.scrollWidth/2;if(half>0)tk.style.transform='translateX('+(-((scrollY*.4)%half)).toFixed(1)+'px)';});},{passive:true});}
+  /* The Lyck hero video plays once each time it comes on screen */
+  var hv=document.querySelector('.hv');if(hv)hv.addEventListener('playing',function(){hv.classList.add('on');});
+  if(hv&&!RM&&'IntersectionObserver' in window){new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){hv.preload='auto';try{hv.currentTime=0;}catch(x){}var pr=hv.play();if(pr)pr.catch(function(){});}else hv.pause();});},{threshold:.3}).observe(hv);}
+
+  /* pop-outs: tap anything with more to say and a panel opens */
+  var BEE={design:['u-architect','b-design'],check:['u-detective','b-check'],build:['u-fitter','b-build'],care:['u-florist','b-care'],launch:['u-ribbon','b-launch'],ask:['u-honey','b-ask']};
+  var CTA='<a class="btn mag" href="#check" data-close>Get your free site check</a>';
+  var P={}; /* built from the words in #popsrc, so there is one copy of every pop-out and it is in the page */
+  [].forEach.call(document.querySelectorAll('#popsrc .ps'),function(s){
+    var g=function(q){return s.querySelector(q);},d=s.dataset,a=g('.a');
+    var o={e:g('.e').textContent,t:g('h3').innerHTML,l:g('.l').textContent,u:[].map.call(s.querySelectorAll('li'),function(x){return x.innerHTML;}),a:a?a.innerHTML:CTA};
+    ['c','bg','img','bee','icon'].forEach(function(k){if(d[k])o[k]=d[k];});if(d.bw)o.bw=+d.bw;
+    P[d.k]=o;
+  });
+  var ICON={pen:'<path d="M4 20l4.5-1 10-10a2.1 2.1 0 0 0-3-3l-10 10L4 20z"/><path d="M14 7l3 3"/>',search:'<circle cx="10.5" cy="10.5" r="6"/><path d="M15 15l5 5"/>',phone:'<rect x="7" y="2.5" width="10" height="19" rx="2.5"/><path d="M11 18.5h2"/>',shield:'<path d="M12 3l7 3v5c0 4.5-3 8.5-7 10-4-1.5-7-5.5-7-10V6l7-3z"/><path d="M9 12l2 2 4-4"/>',mail:'<rect x="3" y="5.5" width="18" height="13" rx="2.5"/><path d="M3.5 7l8.5 6 8.5-6"/>'};
+  var STEPS=['check','design','build','launch','care'],SNAME=['Site check','Design','Build','Launch','Support'];
+  var pop=document.getElementById('pop'),lastFocus=null;
+  var behind=[document.querySelector('.skip'),document.querySelector('header.nav'),document.getElementById('top'),document.querySelector('footer.foot')];
+  function openPop(key){
+    var d=P[key];if(!d)return;if(!pop.classList.contains('open'))lastFocus=document.activeElement;
+    var art=document.getElementById('popArt'),col=d.c?'var(--'+d.c+')':'var(--honey)';
+    document.getElementById('popCard').style.setProperty('--pc',d.c&&d.c!=='ask'?col:'var(--honey)');
+    document.getElementById('popCard').classList.toggle('shot',!!d.img);
+    if(d.img){art.className='art shotart'+(d.logo?' logoart':'');art.style.background=d.bg||(d.logo?'#0B1322':'#FAF7EE');art.innerHTML='<img loading="lazy" decoding="async" class="full" src="'+d.img+'" alt="">';}
+    else if(d.bee){art.className='art glass fit svcart';art.style.cssText='--c:var(--honey)';art.innerHTML='<img decoding="async" class="bee" style="--w:'+d.bw+'" src="img/'+d.bee+'.webp" alt=""><span class="inc">Included in every website</span>';}
+    else if(d.icon){art.className='art iconart';art.style.cssText='';art.innerHTML='<i class="h1"></i><i class="h2"></i><i class="h3"></i><span class="bighex"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">'+ICON[d.icon]+'</svg></span><span class="inc">Included in every website</span>';}
+    else{art.className='art glass fit';art.style.cssText='--c:'+col;art.innerHTML='<img loading="lazy" decoding="async" class="bee '+BEE[d.c][1]+'" src="img/'+BEE[d.c][0]+'.webp" alt="">';}
+    document.getElementById('popE').textContent=d.e;document.getElementById('popT').innerHTML=d.t;document.getElementById('popL').textContent=d.l;
+    document.getElementById('popU').innerHTML=d.u.map(function(x){return '<li>'+x+'</li>';}).join('');
+    document.getElementById('popA').innerHTML=d.a+'<button class="ghost" data-close>Close</button>';
+    var si=STEPS.indexOf(key),nav=document.getElementById('popN');
+    if(si>-1){nav.hidden=false;nav.innerHTML='<button class="sbtn" data-go="'+STEPS[(si+4)%5]+'" aria-label="Previous step">←</button><div class="sdots">'+STEPS.map(function(k,j){return '<button class="sdot'+(j===si?' on':'')+'" data-go="'+k+'" style="--c:var(--'+k+')" aria-label="Step '+(j+1)+': '+SNAME[j]+'"><b>'+(j+1)+'</b><span>'+SNAME[j]+'</span></button>';}).join('')+'</div><button class="sbtn" data-go="'+STEPS[(si+1)%5]+'" aria-label="Next step">→</button>';}
+    else{nav.hidden=true;nav.innerHTML='';}
+    pop.dataset.key=key;
+    if(!pop.classList.contains('open')){try{history.pushState({dhbPop:1},'');}catch(e){}}pop.classList.add('open');pop.setAttribute('aria-hidden','false');behind.forEach(function(x){if(x)x.inert=true;});document.body.style.overflow='hidden';document.getElementById('popCard').scrollTop=0;
+    setTimeout(function(){pop.querySelector('.x').focus();},50);
+  }
+  function closePop(fromBack){if(!pop.classList.contains('open'))return;if(!fromBack){try{if(history.state&&history.state.dhbPop)history.back();}catch(e){}}pop.classList.remove('open');pop.setAttribute('aria-hidden','true');behind.forEach(function(x){if(x)x.inert=false;});document.body.style.overflow='';if(lastFocus)lastFocus.focus();}
+  document.addEventListener('click',function(e){
+    var g=e.target.closest('[data-go]');if(g&&pop.contains(g)){openPop(g.getAttribute('data-go'));var cd=document.getElementById('popCard');cd.classList.remove('swap');void cd.offsetWidth;cd.classList.add('swap');return;}
+    var c=e.target.closest('[data-close]');if(c&&pop.contains(c)){if(c.getAttribute('href')!=='#check'&&c.getAttribute('href')!=='#questions')e.preventDefault();closePop();return;}
+    if(e.target.closest('a[target="_blank"]'))return; /* real links to other sites just work */
+    var t=e.target.closest('[data-pop]');if(t&&!pop.contains(t)){e.preventDefault();openPop(t.getAttribute('data-pop'));}
+  });
+  document.addEventListener('keydown',function(e){
+    if(e.key==='Escape'&&pop.classList.contains('open'))closePop();
+    if(e.key==='Tab'&&pop.classList.contains('open')){var fs=[].slice.call(pop.querySelectorAll('a[href],button:not([disabled])')).filter(function(x){return x.getClientRects().length;});if(fs.length){var f0=fs[0],f1=fs[fs.length-1],ae=document.activeElement;if(!pop.contains(ae)){e.preventDefault();f0.focus();}else if(e.shiftKey&&ae===f0){e.preventDefault();f1.focus();}else if(!e.shiftKey&&ae===f1){e.preventDefault();f0.focus();}}}
+    if(pop.classList.contains('open')&&(e.key==='ArrowRight'||e.key==='ArrowLeft')){var si=STEPS.indexOf(pop.dataset.key);if(si>-1)openPop(STEPS[(si+(e.key==='ArrowRight'?1:4))%5]);}
+    if((e.key==='Enter'||e.key===' ')&&e.target.matches&&e.target.matches('[data-pop][role=button]')){e.preventDefault();openPop(e.target.getAttribute('data-pop'));}
+  });
+  window.addEventListener('popstate',function(){if(pop.classList.contains('open'))closePop(true);});
+  var sx=null,sy=null;var pc=document.getElementById('popCard');
+  pc.addEventListener('touchstart',function(e){var t=e.touches[0];sx=t.clientX;sy=t.clientY;},{passive:true});
+  pc.addEventListener('touchend',function(e){if(sx===null)return;var t=e.changedTouches[0],dx=t.clientX-sx,dy=t.clientY-sy;sx=null;var si=STEPS.indexOf(pop.dataset.key);if(si>-1&&Math.abs(dx)>60&&Math.abs(dx)>Math.abs(dy)*1.5)openPop(STEPS[(si+(dx<0?1:4))%5]);},{passive:true});
+  /* one question open at a time */
+  var ds=document.querySelectorAll('.faq details');
+  ds.forEach(function(d){d.addEventListener('toggle',function(){if(d.open)ds.forEach(function(o){if(o!==d)o.open=false;});});});
+  var SEND_URL=''; /* The address the form posts to. Empty until the site is on its own domain. */
+  var form=document.getElementById('checkForm'),ferr=document.getElementById('formErr'),fS=document.getElementById('fSite'),fE=document.getElementById('fEmail');
+  [fS,fE].forEach(function(i){i.addEventListener('input',function(){i.removeAttribute('aria-invalid');ferr.textContent='';});});
+  form.addEventListener('submit',function(e){
+    e.preventDefault();
+    var sv=fS.value.trim(),mv=fE.value.trim(),bad=null,msg='';
+    fS.removeAttribute('aria-invalid');fE.removeAttribute('aria-invalid');
+    if(!/^\S+\.\S{2,}$/.test(sv)){bad=fS;msg=sv?'That website address doesn’t look right. Try something like yourbusiness.co.uk.':'Add your website address, for example yourbusiness.co.uk.';}
+    else if(!/^\S+@\S+\.\S{2,}$/.test(mv)){bad=fE;msg=mv?'That email address doesn’t look right. Check it and try again.':'Add your email address so we can send your summary.';}
+    if(bad){ferr.textContent=msg;bad.setAttribute('aria-invalid','true');bad.focus();return;}
+    ferr.textContent='';
+    var done=document.getElementById('formDone');
+    function finish(t){done.textContent=t;document.getElementById('formTile').classList.add('sent');done.focus();}
+    if(!SEND_URL){finish('Thanks. Our form isn’t switched on yet, so nothing has been sent.');return;}
+    var btn=form.querySelector('button[type=submit]');btn.disabled=true;btn.textContent='Sending…';
+    fetch(SEND_URL,{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({site:sv,email:mv})}).then(function(r){if(!r.ok)throw 0;finish('Thank you, your site check request is in. We’ll email your summary as soon as we’ve been through your site.');}).catch(function(){btn.disabled=false;btn.textContent='Send my site check';ferr.textContent='We couldn’t send that. Check your connection and try again.';});
+  });
+})();
+</script>
+
+<script>
+/* How far each bee hops up on hover: the height of its words panel, or as much headroom as the tile has */
+(function(){
+  var tiles=[].slice.call(document.querySelectorAll('.hgrid .crew'));
+  function lifts(){tiles.forEach(function(t){var m=t.querySelector('.meet'),b=t.querySelector('img.bee');if(!m||!b||!b.offsetHeight)return;var room=t.clientHeight-b.offsetHeight-6;t.style.setProperty('--lift',Math.max(0,Math.min(m.offsetHeight+16,room))+'px');});}
+  lifts();addEventListener('load',lifts);addEventListener('resize',lifts);
+  tiles.forEach(function(t){t.addEventListener('mouseenter',lifts);});
+})();
+</script>
+<script>
+/* Bees do their job. Each clip is one small video with the bee in its top half and the bee's outline in its bottom half.
+   The halves are joined on a canvas, so the bee has no background, and the canvas sits exactly over the still picture.
+   A bee performs once and hands back to the still. Reduced motion, data saver and slow connections keep the stills. */
+(function(){
+  var RM=matchMedia('(prefers-reduced-motion: reduce)').matches,cn=navigator.connection||{};
+  if(RM||cn.saveData||/2g/.test(cn.effectiveType||''))return;
+  var stills=[].slice.call(document.querySelectorAll('img[data-clip]'));
+  var fine=matchMedia('(hover:hover) and (pointer:fine)').matches;
+  var POP={"u-detective":["detective",""],"u-architect":["architect",""],"u-fitter":["fitter",""],"u-ribbon":["ribbon",""],"u-florist":["florist",""],"u-svc-fast":["solicitor",""],"u-svc-words":["writer","","0.016,0.017,0.044,0.015"],"u-svc-enq":["enquiries","","0.137,0.333,0.013,0.019"],"u-svc-phone":["phone","","0.095,0.097,0.011,0.145"],"u-design2":["architect","-0.0169,-0.3846,1.0169,1.3846"]}; /* pop-out pictures that have a clip: file name -> [clip, fit, room] */
+  var glc,gl,uE,vids={},active=0,waiting=[];
+  document.documentElement.classList.add('clips');
+  function initGL(){
+    if(gl)return true;if(gl===false)return false;
+    try{
+      glc=document.createElement('canvas');glc.width=640;glc.height=600;
+      gl=glc.getContext('webgl',{premultipliedAlpha:true,alpha:true,antialias:false});if(!gl){gl=false;return false;}
+      var sh=function(t,s){var o=gl.createShader(t);gl.shaderSource(o,s);gl.compileShader(o);return o;},pr=gl.createProgram();
+      gl.attachShader(pr,sh(gl.VERTEX_SHADER,'attribute vec2 p;varying vec2 u;void main(){u=p*.5+.5;gl_Position=vec4(p,0.,1.);}'));
+      gl.attachShader(pr,sh(gl.FRAGMENT_SHADER,'precision mediump float;varying vec2 u;uniform sampler2D t;uniform float e;void main(){float y=u.y*(.5-2.*e)+e;vec3 c=texture2D(t,vec2(u.x,y+.5)).rgb;float a=texture2D(t,vec2(u.x,y)).r;gl_FragColor=vec4(min(c,vec3(a)),a);}'));
+      gl.linkProgram(pr);if(!gl.getProgramParameter(pr,gl.LINK_STATUS)){gl=false;return false;}
+      gl.useProgram(pr);uE=gl.getUniformLocation(pr,'e');
+      var b=gl.createBuffer();gl.bindBuffer(gl.ARRAY_BUFFER,b);gl.bufferData(gl.ARRAY_BUFFER,new Float32Array([-1,-1,1,-1,-1,1,1,1]),gl.STATIC_DRAW);
+      var l=gl.getAttribLocation(pr,'p');gl.enableVertexAttribArray(l);gl.vertexAttribPointer(l,2,gl.FLOAT,false,0,0);
+      gl.bindTexture(gl.TEXTURE_2D,gl.createTexture());
+      gl.texParameteri(gl.TEXTURE_2D,gl.TEXTURE_WRAP_S,gl.CLAMP_TO_EDGE);gl.texParameteri(gl.TEXTURE_2D,gl.TEXTURE_WRAP_T,gl.CLAMP_TO_EDGE);
+      gl.texParameteri(gl.TEXTURE_2D,gl.TEXTURE_MIN_FILTER,gl.LINEAR);gl.texParameteri(gl.TEXTURE_2D,gl.TEXTURE_MAG_FILTER,gl.LINEAR);
+      gl.pixelStorei(gl.UNPACK_FLIP_Y_WEBGL,true);gl.clearColor(0,0,0,0);
+      return true;
+    }catch(e){gl=false;return false;}
+  }
+  function draw(v,cv,fit){
+    var w=v.videoWidth,h=v.videoHeight/2;if(!w)return false;
+    if(glc.width!==w||glc.height!==h){glc.width=w;glc.height=h;}
+    gl.viewport(0,0,w,h);gl.uniform1f(uE,1/(h*2));
+    try{gl.texImage2D(gl.TEXTURE_2D,0,gl.RGBA,gl.RGBA,gl.UNSIGNED_BYTE,v);}catch(e){return false;}
+    gl.clear(gl.COLOR_BUFFER_BIT);gl.drawArrays(gl.TRIANGLE_STRIP,0,4);
+    var x=cv.getContext('2d');x.clearRect(0,0,cv.width,cv.height);
+    x.drawImage(glc,fit[0]*cv.width,fit[1]*cv.height,fit[2]*cv.width,fit[3]*cv.height);return true;
+  }
+  function video(name){
+    var v=vids[name];if(v)return v;
+    v=document.createElement('video');v.crossOrigin='anonymous';v.muted=true;v.defaultMuted=true;v.playsInline=true;v.setAttribute('muted','');v.setAttribute('playsinline','');v.preload='auto';
+    v.src='img/'+name+'-a.mp4';try{v.load();}catch(e){}
+    vids[name]=v;return v;
+  }
+  function canvasFor(img,v){
+    if(img._cv)return img._cv;
+    var c=document.createElement('canvas'),w=v.videoWidth,h=v.videoHeight/2,f=img.getAttribute('data-fit');
+    img._fit=f?f.split(',').map(Number):[0,0,1,1];
+    var rm=img.getAttribute('data-room');
+    if(rm){ /* the clip's frame is bigger than the picture, so movement can leave the picture's box without being cut off */
+      img._room=rm.split(',').map(Number);c.width=w;c.height=h;c.className='clipcv cliproom';c.setAttribute('aria-hidden','true');
+      img.insertAdjacentElement('afterend',c);img._cv=c;roomPlace(img,c);return c;
+    }
+    c.width=w;c.height=f&&img.naturalWidth?Math.round(w*img.naturalHeight/img.naturalWidth):h;
+    c.className=(img.className?img.className+' ':'')+'clipcv';c.setAttribute('aria-hidden','true');
+    if(img.getAttribute('style'))c.setAttribute('style',img.getAttribute('style'));
+    if(!/(^|\s)s?bee(\s|$)/.test(img.className))c.classList.add('clipabs');  /* no shared placing class: place it over the picture by measuring */
+    img.insertAdjacentElement('afterend',c);img._cv=c;return c;
+  }
+  /* room = extra space left, top, right, bottom as fractions of the picture. The canvas is laid over the picture by measuring it,
+     and copies the picture's own movement (the hop on hover) so the two never drift apart. */
+  function roomPlace(img,cv){
+    var r=img._room,cs=getComputedStyle(img),W=parseFloat(cs.width)||img.offsetWidth,H=parseFloat(cs.height)||img.offsetHeight;
+    var abs=cs.position==='absolute'||cs.position==='fixed';
+    var L=abs&&cs.left!=='auto'?parseFloat(cs.left)+(parseFloat(cs.marginLeft)||0):img.offsetLeft,T=abs&&cs.top!=='auto'?parseFloat(cs.top)+(parseFloat(cs.marginTop)||0):img.offsetTop;
+    /* where the picture really sits inside its box, for the tiles whose box is a different shape from the picture */
+    var w=W,h=H,ox=0,oy=0,a=img.naturalWidth/img.naturalHeight;
+    if(a&&cs.objectFit==='contain'){w=Math.min(W,H*a);h=w/a;var op=(cs.objectPosition||'50% 50%').split(' ');
+      ox=(W-w)*(/%/.test(op[0])?parseFloat(op[0]):50)/100;oy=(H-h)*(/%/.test(op[1]||'')?parseFloat(op[1]):50)/100;}
+    cv.style.left=(L+ox-r[0]*w)+'px';cv.style.top=(T+oy-r[1]*h)+'px';cv.style.width=(w*(1+r[0]+r[2]))+'px';cv.style.height=(h*(1+r[1]+r[3]))+'px';
+    cv.style.transformOrigin=(r[0]*w+W/2-ox)+'px '+(r[1]*h+H/2-oy)+'px';
+    cv.style.transform=cs.transform;cv.style.filter=cs.filter;cv.style.zIndex=cs.zIndex;
+  }
+  function place(img,cv){cv.style.left=img.offsetLeft+'px';cv.style.top=img.offsetTop+'px';cv.style.width=img.offsetWidth+'px';cv.style.height=img.offsetHeight+'px';}
+  function inView(el){var r=el.getBoundingClientRect();return r.width>0&&r.bottom>0&&r.top<innerHeight&&r.right>0&&r.left<innerWidth;}
+  function pump(){while(waiting.length&&!active){var i=waiting.shift();if(!inView(i))continue;if(i===team)teamPlay();else if(i._seen)perform(i,true);}}
+  /* auto = started by the page (scrolling into view), so it waits its turn. A pointer, a key or a tap starts straight away. */
+  function perform(img,auto,takeover){
+    var v=video(img.getAttribute('data-clip'));
+    if(!inView(img)||!initGL())return;
+    if(v._busy){
+      /* the clip is in use. Hand it over if a pop-out has just opened on top of the bee using it,
+         or if that bee is no longer on screen and a person asked for this one. */
+      if(v._img&&v._img!==img&&(takeover||(!auto&&!inView(v._img))))v._finish();else return;
+    }
+    if(auto&&active){if(waiting.indexOf(img)<0)waiting.push(img);return;}
+    var cv=null,shown=false,done=false,dead=setTimeout(finish,9000);
+    v._busy=true;v._img=img;v._finish=finish;active++;
+    /* each performance keeps its own "done" flag, so a late callback from an earlier one can never stop a later one */
+    function finish(){
+      if(done)return;done=true;clearTimeout(dead);
+      img.classList.remove('clipoff');if(cv){cv.classList.remove('on');cv._until=performance.now()+400;}
+      active--;if(v._finish===finish){v._busy=false;v._img=null;try{v.pause();}catch(e){}}
+      setTimeout(pump,250);
+    }
+    function next(){if(v.requestVideoFrameCallback)v.requestVideoFrameCallback(tick);else requestAnimationFrame(tick);}
+    function tick(){
+      if(done)return;
+      if(!inView(img)){finish();return;}   /* scrolled away: stop quietly and free the turn */
+      if(v.readyState>=2&&v.videoWidth){
+        if(!cv)cv=canvasFor(img,v);
+        if(cv.classList.contains('clipabs'))place(img,cv);
+        if(img._room&&!cv._follow){cv._follow=true;(function follow(){if(done&&performance.now()>(cv._until||0)){cv._follow=false;return;}roomPlace(img,cv);requestAnimationFrame(follow);})();}
+        if(draw(v,cv,img._fit)&&!shown){shown=true;cv.classList.add('on');setTimeout(function(){if(!done)img.classList.add('clipoff');},130);}
+      }
+      if(v.ended){finish();return;}
+      next();
+    }
+    v.onended=function(){if(!done){if(cv)draw(v,cv,img._fit);finish();}};
+    v.onerror=finish;
+    try{if(v.readyState>0)v.currentTime=0;}catch(e){}
+    var p=v.play();if(p&&p.catch)p.catch(finish);
+    next();
+  }
+  function tileOf(img){return img.closest('.crew,.det,.hx,.svc,.ask,.hello')||img.parentElement;}
+  stills.forEach(function(img){
+    var t=tileOf(img),timer;
+    if(fine){
+      t.addEventListener('mouseenter',function(){timer=setTimeout(function(){perform(img);},120);});
+      t.addEventListener('mouseleave',function(){clearTimeout(timer);});
+    }
+    t.addEventListener('focusin',function(){perform(img);});
+    if(t.classList.contains('hx')){
+      t._was=t.classList.contains('on');
+      new MutationObserver(function(){var on=t.classList.contains('on');if(on&&!t._was)perform(img,true);t._was=on;}).observe(t,{attributes:true,attributeFilter:['class']});
+    }
+  });
+  /* The team picture is a whole scene, so it is an ordinary video laid over the still */
+  var team=document.querySelector('img[data-video]'),tv=null;
+  function teamPlay(){
+    if(!team||!inView(team))return;
+    if(active){if(waiting.indexOf(team)<0)waiting.push(team);return;}
+    if(!tv){
+      tv=document.createElement('video');tv.muted=true;tv.defaultMuted=true;tv.playsInline=true;tv.setAttribute('muted','');tv.setAttribute('playsinline','');tv.preload='auto';
+      tv.className='clipvid';tv.setAttribute('aria-hidden','true');tv.src='img/'+team.getAttribute('data-video')+'.mp4';
+      var par=team.parentElement;if(getComputedStyle(par).position==='static')par.style.position='relative';
+      team.insertAdjacentElement('afterend',tv);
+      tv.addEventListener('playing',function(){tv.classList.add('on');});
+      /* The scene ends in a different pose from the one it starts in, so it holds its last picture and resets out of sight */
+      var free=function(){if(tv._busy){tv._busy=false;active--;setTimeout(pump,250);}};
+      var end=function(){tv.classList.remove('on');tv._held=false;free();};
+      tv.addEventListener('ended',function(){tv._held=true;free();});tv.addEventListener('error',end);tv._end=end;
+    }
+    if(tv._busy||tv._held)return;
+    place(team,tv);tv.style.borderRadius=getComputedStyle(team).borderRadius;
+    tv._busy=true;active++;try{if(tv.readyState>0)tv.currentTime=0;}catch(e){}
+    var p=tv.play();if(p&&p.catch)p.catch(tv._end);
+    setTimeout(function(){if(tv._busy&&tv.paused)tv._end();},9000);
+  }
+  if(team&&fine)team.parentElement.addEventListener('mouseenter',function(){setTimeout(teamPlay,120);});
+  if('IntersectionObserver' in window){
+    /* single bees perform when they scroll into view; on touch screens so do the swipe cards and the list rows */
+    var io=new IntersectionObserver(function(es){es.forEach(function(e){
+      var img=e.target,hx=img.closest('.hx');
+      if(e.isIntersecting&&e.intersectionRatio>=.8){
+        if(!img._seen){img._seen=true;
+          if(img===team)setTimeout(teamPlay,400);
+          else if(!hx||hx.classList.contains('on'))setTimeout(function(){perform(img,true);},350);}
+      }else if(!e.isIntersecting){img._seen=false;if(img===team&&tv&&(tv._busy||tv._held)){try{tv.pause();}catch(x){}tv._end();}}
+    });},{threshold:[0,.8]});
+    /* clips are fetched only when needed: on touch screens when the bee is about to come on screen,
+       on laptops when the pointer first enters that part of the page. Nobody downloads a clip they will not see. */
+    var pre=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){video(e.target.getAttribute('data-clip'));pre.unobserve(e.target);}});},{rootMargin:fine?'300px':'80px'});
+    var arm=function(){
+      stills.forEach(function(img){
+        var t=tileOf(img),tile=t.classList.contains('crew')||t.classList.contains('svc')||t.classList.contains('hx');
+        if(fine&&tile){
+          var sec=img.closest('section')||document.body;
+          if(!sec._warm){sec._warm=[];sec.addEventListener('mouseenter',function(){sec._warm.forEach(video);},{once:true});}
+          sec._warm.push(img.getAttribute('data-clip'));
+          if(!t.classList.contains('hx'))return;      /* on a laptop the tiles wait for the pointer */
+        }else pre.observe(img);
+        io.observe(img);
+      });
+      if(team)io.observe(team);
+    };
+    if(document.readyState==='complete')setTimeout(arm,500);else addEventListener('load',function(){setTimeout(arm,500);});
+  }
+  /* pop-outs: the bee performs once, larger, as its pop-out opens */
+  var art=document.getElementById('popArt');
+  if(art&&window.MutationObserver){
+    new MutationObserver(function(){
+      var img=art.querySelector('img');if(!img||img._bound)return;img._bound=true;
+      var m=/([\w-]+)\.webp/.exec(img.getAttribute('src')||''),e=m&&POP[m[1]];if(!e)return;
+      img.setAttribute('data-clip',e[0]);if(e[1])img.setAttribute('data-fit',e[1]);if(e[2])img.setAttribute('data-room',e[2]);
+      setTimeout(function(){if(img.isConnected)perform(img,false,true);},520);
+    }).observe(art,{childList:true});
+  }
+})();
+</script>
+<script>
+/* Flying Honey. One strip of small pictures: two wing-beat frames, then a spin. Her wings beat while she is on the move,
+   she spins once when she lands, and then she is a still picture again, so nothing on the page moves for ever.
+   Reduced motion, data saver and slow connections keep the still. */
+(function(){
+  var RM=matchMedia('(prefers-reduced-motion: reduce)').matches,cn=navigator.connection||{};
+  if(RM||cn.saveData||/2g/.test(cn.effectiveType||''))return;
+  var N=19,SPIN=[2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,4,3,2],SRC='img/honey-fly.webp',ready=0,hosts=[];
+  function load(){if(ready)return;ready=1;var im=new Image();im.onload=function(){ready=2;hosts.forEach(function(h){h.spr.style.backgroundImage='url('+SRC+')';});};im.src=SRC;}
+  function host(el,spr){var h={el:el,spr:spr,i:0,q:null,want:false,timer:0};hosts.push(h);if(ready===2)spr.style.backgroundImage='url('+SRC+')';return h;}
+  function show(h,f){h.spr.style.backgroundPosition=(f/(N-1)*100)+'% 0';}
+  function stop(h){clearInterval(h.timer);h.timer=0;h.el.classList.remove('spron');}
+  function tick(h){
+    if(ready!==2){if(!h.want&&!h.q)stop(h);return;}
+    if(h.q){show(h,h.q.shift());if(!h.q.length)h.q=null;}
+    else if(h.want){h.i^=1;show(h,h.i);}
+    else{stop(h);return;}
+    h.el.classList.add('spron');
+  }
+  function start(h){if(!h.timer){h.timer=setInterval(function(){tick(h);},80);tick(h);}}
+  /* on the steps board */
+  var fly=document.getElementById('flyer'),map=document.getElementById('hiveMap');
+  if(fly&&map&&fly.querySelector('.spr')){
+    var F=host(fly,fly.querySelector('.spr')),lastMove=0,began=0,lastSpin=0,going=false;
+    if('IntersectionObserver' in window)new IntersectionObserver(function(es,o){if(es[0].isIntersecting){load();o.disconnect();}},{rootMargin:'500px'}).observe(map);else load();
+    window.__fly=function(mv,now){
+      if(mv){F.want=true;lastMove=now;if(!going){going=true;began=now;}start(F);}
+      else if(going&&now-lastMove>140){
+        going=false;F.want=false;
+        if(now-began>450&&now-lastSpin>2600&&!F.q&&ready===2){lastSpin=now;F.q=SPIN.slice();start(F);}
+      }
+    };
+  }
+  /* on the logo at the top, while the pointer is on it */
+  var lg=document.querySelector('header.nav .logo'),lim=lg&&lg.querySelector('img');
+  if(lg&&lim&&matchMedia('(hover:hover) and (pointer:fine)').matches){
+    var sp=document.createElement('i');sp.className='spr';sp.setAttribute('aria-hidden','true');lg.style.position='relative';lg.appendChild(sp);
+    var L=host(lg,sp);
+    var placeL=function(){var w=lim.offsetWidth,h=lim.offsetHeight,a=640/600,cw=Math.min(w,h*a),ch=cw/a;sp.style.left=(lim.offsetLeft+(w-cw)/2)+'px';sp.style.top=(lim.offsetTop+(h-ch)/2)+'px';sp.style.width=(cw*1.02)+'px';sp.style.height=(ch*1.015)+'px';};
+    lg.addEventListener('mouseenter',function(){load();placeL();L.want=true;start(L);});
+    lg.addEventListener('mouseleave',function(){L.want=false;});
+  }
+})();
+</script>
+</body>
+</html>
