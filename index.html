@@ -123,7 +123,7 @@ section{padding-block:64px}
 
 /* work */
 .wgrid{display:grid;grid-template-columns:1.6fr 1fr;grid-template-rows:auto;gap:var(--gap)}
-.case{grid-row:span 3;min-height:560px;background:#0D0B0A url(img/lyck.webp) left top/cover}
+.case{grid-row:span 3;min-height:560px;background:#0D0B0A}
 .case::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,transparent 50%,rgba(0,0,0,.85))}
 .case .cap{position:absolute;left:24px;right:24px;bottom:22px;z-index:2;display:flex;justify-content:space-between;align-items:flex-end;gap:16px;flex-wrap:wrap}
 .case .cap b{display:block;font:600 34px/1 var(--serif);font-variation-settings:"SOFT" 100}
@@ -225,7 +225,6 @@ section{padding-block:64px}
 .prog i{width:28px;height:5px;border-radius:9px;background:rgba(246,238,220,.18);overflow:hidden;position:relative}
 .prog i b{position:absolute;inset:0;background:var(--honey);transform-origin:left;transform:scaleX(var(--p,0))}
 
-/* lyck: whole homepage in a browser frame with notes */
 .case{padding:18px 18px 0;background:var(--tile);min-height:0;cursor:pointer}
 .case::after{display:none}
 .browser{border-radius:14px;overflow:hidden;background:#FAF7EE;box-shadow:0 20px 40px -18px rgba(0,0,0,.7)}
@@ -291,15 +290,14 @@ section{padding-block:64px}
 .det.fit .bee{width:calc(var(--w) * 92%)}
 .ask.fit .bee{width:calc(var(--w) * 88%)}
 .card .art.fit .bee{width:min(100%,calc(var(--w) * 135%))}
-/* lyck features listed under the screenshot, not on it */
 .feats{list-style:none;margin:16px 6px 0;padding:0;display:flex;flex-wrap:wrap;gap:8px}
 .feats li{display:flex;align-items:center;gap:8px;background:#1C1814;border-radius:99px;padding:8px 13px;font:600 13px/1 var(--sans);color:#E8E0D2}
 .feats li::before{content:"";width:10px;height:11px;background:var(--honey);clip-path:polygon(50% 0,100% 25%,100% 75%,50% 100%,0 75%,0 25%)}
 .case .cap .go{color:var(--black)}
-.rk9{padding:58px 24px 24px;display:flex;flex-direction:column;justify-content:flex-end;gap:6px;min-height:180px}
-.rk9 b{font:600 26px/1 var(--serif);font-variation-settings:"SOFT" 100}
-.rk9 span:not(.pill):not(.go2){color:var(--mute);font-size:15px}
-.rk9 .go2{margin-top:8px;align-self:flex-start;background:var(--cream);color:var(--black);border-radius:99px;padding:10px 15px;font:600 14px/1 var(--sans)}
+.wkc{padding:58px 24px 24px;display:flex;flex-direction:column;justify-content:flex-end;gap:6px;min-height:180px}
+.wkc b{font:600 26px/1 var(--serif);font-variation-settings:"SOFT" 100}
+.wkc span:not(.pill):not(.go2){color:var(--mute);font-size:15px}
+.wkc .go2{margin-top:8px;align-self:flex-start;background:var(--cream);color:var(--black);border-radius:99px;padding:10px 15px;font:600 14px/1 var(--sans)}
 @media (max-width:1060px){.wstat{grid-column:auto}}
 @media (max-width:520px){.nxt{display:none}}
 .wstat{grid-column:1/-1}
@@ -336,7 +334,6 @@ section{padding-block:64px}
 /* friendlier band: rounded, inset, gently tilted */
 .band{margin-top:40px;border-radius:0;transform:none;box-shadow:none;overflow:hidden;clip-path:polygon(28px 0,calc(100% - 28px) 0,100% 50%,calc(100% - 28px) 100%,28px 100%,0 50%)}
 .band .tick{padding:16px 0}
-/* lyck hero video sits exactly over the photo in the screenshot */
 .shot .hv{position:absolute;left:41.4%;top:7.67%;width:58.6%;height:92.33%;object-fit:cover;object-position:70% 50%;opacity:0;transition:opacity .6s}
 .shot .hv.on{opacity:1}
 .ldot.amber{background:#F2B32B;animation:none}
@@ -355,7 +352,6 @@ section{padding-block:64px}
 .pin{height:auto}.pin .hive{position:relative;top:auto}
 @media (max-width:1060px){.wgrid .case:not(.c2),.case.c2,.rkinfo,.wstat{grid-column:auto;grid-row:auto}}
 
-/* RK9 info tile: phone mockup fills the space */
 .rkinfo{position:relative;justify-content:flex-end}
 .rkinfo .rkphone{position:absolute;right:22px;top:22px;bottom:22px;height:calc(100% - 44px);width:auto;max-width:44%;object-fit:contain;filter:drop-shadow(0 20px 30px rgba(0,0,0,.6))}
 .rkinfo .rklogo{width:64px;margin:0 0 6px}
@@ -389,7 +385,6 @@ section{padding-block:64px}
 .worktile::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,transparent 45%,rgba(0,0,0,.7))}
 .worktile .wcap{position:absolute;left:16px;bottom:14px;z-index:3;color:#fff;font:500 13px/1.3 var(--sans);display:grid}
 .worktile .wcap b{font:600 22px/1 var(--serif);font-variation-settings:"SOFT" 100}
-/* rk9 card, full width, in RK9's own night colours until the live screenshot arrives */
 .rkcard{grid-column:1/-1;grid-row:3;background:#0B1322;box-shadow:inset 0 0 0 1px #1C2740;padding:28px;cursor:pointer;min-height:0}
 .rkcard{display:grid;grid-template-columns:1.55fr 1fr;gap:28px;align-items:center}
 .rkcard .rkl{display:grid;gap:12px;justify-items:start}
@@ -491,9 +486,9 @@ section{padding-block:64px}
 
 /* spacing */
 section{padding-block:64px}
-#work,#check{padding-top:96px}
+#wkz,#check{padding-top:96px}
 #how,#questions{padding-block:48px}
-.svc,.quote,.faq,.rk9{padding:24px}
+.svc,.quote,.faq,.wkc{padding:24px}
 .hgrid .lead,.form,.rkcard,.card .txt{padding:40px}
 .ask{padding:24px}
 .rkinfo{padding:56px 24px 24px}
@@ -514,8 +509,8 @@ section{padding-block:64px}
 .btn:hover,.case .go:hover,.rkbtns .go:hover{box-shadow:none;filter:brightness(1.07)}
 .btn.dark{background:var(--black);color:var(--honey)}
 .fbrand .btn.dark{background:var(--honey);color:var(--black)}
-.links .btn,.case .go,.rkbtns .go,.rkbtns .go2,.rkinfo .go2,.rk9 .go2{height:44px;padding:0 16px;font-size:14px}
-.rkbtns .go2,.rkinfo .go2,.rk9 .go2,.card .ghost{display:inline-flex;align-items:center;gap:8px;border-radius:99px;background:transparent;color:var(--cream);box-shadow:inset 0 0 0 1.5px #5A5045;font:600 14px/1 var(--sans);transition:box-shadow var(--fast) var(--ease)}
+.links .btn,.case .go,.rkbtns .go,.rkbtns .go2,.rkinfo .go2,.wkc .go2{height:44px;padding:0 16px;font-size:14px}
+.rkbtns .go2,.rkinfo .go2,.wkc .go2,.card .ghost{display:inline-flex;align-items:center;gap:8px;border-radius:99px;background:transparent;color:var(--cream);box-shadow:inset 0 0 0 1.5px #5A5045;font:600 14px/1 var(--sans);transition:box-shadow var(--fast) var(--ease)}
 .card .ghost{height:48px;padding:0 22px;font-size:16px}
 .hx .n{font-size:14px}
 .rkbtns .go2:hover,.card .ghost:hover{box-shadow:inset 0 0 0 1.5px var(--cream)}
@@ -563,7 +558,7 @@ section{padding-block:64px}
 @media (max-width:520px){
   :root{--r:18px}
   section{padding-block:48px}
-  #work,#check{padding-top:64px}
+  #wkz,#check{padding-top:64px}
   .hgrid .lead,.form,.rkcard,.svc,.quote,.ask{padding:20px}
   .pill{font-size:12px;padding:7px 10px}
   .links .lg{display:none}.links .sh2{display:inline}
@@ -652,7 +647,7 @@ section[id],main[id]{scroll-margin-top:84px}
   .od{display:none}.om{display:inline}
   .nav .in{height:60px}
   section{padding-block:40px}
-  #work,#check{padding-top:56px}
+  #wkz,#check{padding-top:56px}
   #how,#questions{padding-block:40px}
   .band{margin-top:28px}
   .sh{margin-bottom:20px;gap:10px}
@@ -858,7 +853,7 @@ button.tlink{padding:12px 0}
 @media (min-width:761px) and (max-width:1060px){
   .nav .in{height:68px}
   section{padding-block:56px}
-  #work,#check{padding-top:72px}
+  #wkz,#check{padding-top:72px}
   #how,#questions{padding-block:56px}
   .sh h2{font-size:clamp(40px,5.2vw,54px)}
   .lead h1{font-size:46px;padding-right:calc(clamp(74px,8.5vw,120px) + 40px)}
@@ -999,7 +994,7 @@ footer.foot.yel .fl .flink{color:var(--cream)}
 <header class="nav">
   <div class="in">
     <a class="logo" href="#top"><img src="img/u-honey.webp" alt="" width="640" height="600" srcset="img/u-honey-160.webp 160w, img/u-honey.webp 640w" sizes="(max-width:340px) 26px, (max-width:400px) 30px, 36px">digital honeybee</a>
-    <nav class="links" aria-label="Main"><a href="#work">Our work</a><a href="#how">How it works</a><a href="#questions">Questions</a><a class="btn mag" href="#check"><span class="lg">Get your free site check</span><span class="sh2">Site check</span></a></nav>
+    <nav class="links" aria-label="Main"><a href="#how">How it works</a><a href="#questions">Questions</a><a class="btn mag" href="#check"><span class="lg">Get your free site check</span><span class="sh2">Site check</span></a></nav>
   </div>
 </header>
 
@@ -1030,30 +1025,6 @@ footer.foot.yel .fl .flink{color:var(--cream)}
   <div class="in"><div class="band" aria-hidden="true">
     <div class="tickw"><div class="tick"><span>Design<i></i>Site check<i></i>Build<i></i>Launch<i></i><em>Support</em><i></i>Websites built by hand in London<i></i></span><span>Design<i></i>Site check<i></i>Build<i></i>Launch<i></i><em>Support</em><i></i>Websites built by hand in London<i></i></span></div></div>
   </div></div>
-
-  <section id="work">
-    <div class="in">
-      <div class="sh rv"><div><h2>Built for brands with <em>personality.</em></h2></div><p>Every site is designed from scratch around the business and the way its customers buy.</p></div>
-      <div class="wgrid">
-        <div class="t case dk rv" data-pop="lyck">
-          <div class="browser">
-            <div class="shot"><img loading="lazy" decoding="async" src="img/lyck-full.webp" width="1280" height="587" alt="The Lyck homepage we designed and built"><video class="hv" src="img/lyck-luna.mp4" muted playsinline preload="none" aria-hidden="true"></video>
-            </div></div>
-          <ul class="feats"><li>Designed from scratch</li><li>Online shop built in</li><li>Size finder for customers</li><li>Their own photography, front and centre</li></ul>
-          <div class="cap"><div><b>Lyck</b><span>Luxury leather wear for dogs</span></div><button class="go" type="button" data-pop="lyck">See the project<span class="vh">, Lyck</span></button></div>
-        </div>
-        <figure class="t quote dk rv" data-pop="lyck"><blockquote>“It reflects Lyck in the most perfect way. Luxury, fun, playful and desirable, which is everything we wanted.”</blockquote><cite>Serena, Lyck</cite></figure>
-        <figure class="t quote dk rv" data-pop="lyck"><blockquote>“It really is WOW! I just love it, and thank you both so much for all your patience.”</blockquote><cite>Lynne, founder of Lyck</cite></figure>
-        <div class="t rkcard rv" data-pop="rk9">
-          <div class="browser rkshot"><div class="shot"><img loading="lazy" decoding="async" src="img/rk9-live.webp" width="1400" height="640" alt="The new RK9 North West homepage we designed and built" srcset="img/rk9-live-700.webp 700w, img/rk9-live-1050.webp 1050w, img/rk9-live.webp 1400w" sizes="(max-width:340px) 253px, (max-width:360px) 273px, (max-width:400px) 313px, (max-width:420px) 333px, (max-width:520px) 433px, (max-width:700px) 613px, (max-width:760px) 673px, (max-width:1060px) 973px, (max-width:1280px) 679px, 712px"></div></div>
-          <div class="rkl"><span class="pill soonpill">Launching soon</span><img loading="lazy" decoding="async" class="rklogo" src="img/rk9-shield.webp" alt="RK9 North West logo" width="248" height="260"><b>RK9 North West</b><p>A bold new website for a security and enforcement company covering Manchester and the North West.</p>
-            <ul class="feats"><li>Designed from scratch</li><li>Out of hours number always in view</li><li>Quote requests on every page</li><li>A jobs page for new recruits</li></ul>
-            <div class="rkbtns"><button class="go" type="button" data-pop="rk9">See the project<span class="vh">, RK9 North West</span></button><a class="go2" href="https://rk9-website.digitalhoneybee.workers.dev" target="_blank" rel="noopener">Preview the site ↗</a></div></div>
-        </div>
-        <div class="t wstat rv"><div><b>Your site could be next.</b><span>It starts with a free look at the one you have now.</span></div><a class="btn dark mag" href="#check">Get your free site check</a></div>
-      </div>
-    </div>
-  </section>
 
   <section id="how">
     <div class="in">
@@ -1137,7 +1108,7 @@ footer.foot.yel .fl .flink{color:var(--cream)}
     <div class="ftile">
       <div class="fgrid2">
         <div class="fbrand"><a class="logo" href="#top"><img loading="lazy" decoding="async" src="img/u-honey.webp" alt="" width="640" height="600" srcset="img/u-honey-160.webp 160w, img/u-honey.webp 640w" sizes="(max-width:1060px) 40px, 44px">digital honeybee</a><p>Websites built by hand in London.</p><a class="btn dark mag" href="#check">Get your free site check</a></div>
-        <nav class="fcol" aria-label="Footer"><b>Explore</b><a href="#work">Our work</a><a href="#how">How it works</a><a href="#questions">Questions</a><a href="#check">Free site check</a></nav>
+        <nav class="fcol" aria-label="Footer"><b>Explore</b><a href="#how">How it works</a><a href="#questions">Questions</a><a href="#check">Free site check</a></nav>
         <div class="fcol"><b>What we do</b><button type="button" class="flink" data-pop="s-design">Website design</button><button type="button" class="flink" data-pop="build">Website builds</button><button type="button" class="flink" data-pop="s-google">Words written for you</button><button type="button" class="flink" data-pop="care">Monthly support</button></div>
       </div>
       <div class="sky" aria-hidden="true"><img loading="lazy" decoding="async" src="img/sky.webp" alt="" width="1600" height="504" srcset="img/sky-800.webp 800w, img/sky.webp 1600w" sizes="(max-width:340px) 285px, (max-width:360px) 305px, (max-width:400px) 345px, (max-width:420px) 365px, (max-width:520px) 465px, 645px"></div>
@@ -1155,8 +1126,6 @@ footer.foot.yel .fl .flink{color:var(--cream)}
   <div class="ps" data-k="care" data-c="care"><p class="e">Step 5 · Support</p><h3>We <em>look after it.</em></h3><p class="l">Once you’re live, we look after your site every month.</p><ul><li>Security updates, so your site stays safe</li><li>A round of changes each month, sent as one simple list</li><li>A short report on how your site is doing</li><li>One team to talk to, who already knows your site</li></ul></div>
   <div class="ps" data-k="ask" data-c="ask"><p class="e">Questions</p><h3>Ask us <em>anything.</em></h3><p class="l">Here are the questions people ask us most. Have a look below.</p><ul><li>How long a new website takes</li><li>Whether we write the words for you</li><li>What happens after launch</li><li>Whether you need to know anything technical</li></ul><div class="a"><a class="btn" href="#questions" data-close>See the questions</a></div></div>
   <div class="ps" data-k="privacy" data-c="ask"><p class="e">Privacy</p><h3>How we look after <em>your details.</em></h3><p class="l">When you send the site check form, we receive your website address and your email address. We use them to check your site and email you the summary.</p><ul><li>To see or delete what we hold, reply to our email and ask</li><li>Your details reach our inbox through Web3Forms, a form delivery service</li></ul><div class="a"><a class="btn" href="#check" data-close>Back to the form</a></div></div>
-  <div class="ps" data-k="lyck" data-bg="#FAF7EE" data-img="img/lyck-full.webp"><p class="e">Our work · Lyck</p><h3>A luxury shop for <em>stylish dogs.</em></h3><p class="l">Lyck sells luxury leather harnesses and collars for dogs, and the leads to go with them. Their new website is live at lyckdog.com.</p><ul><li>Designed from scratch around their brand</li><li>A full online shop, with a size finder to help customers choose</li><li>Their own photography given room to shine</li><li>“It reflects Lyck in the most perfect way.” Serena, Lyck</li></ul><div class="a"><a class="btn" href="https://lyckdog.com" target="_blank" rel="noopener">Visit lyckdog.com ↗</a></div></div>
-  <div class="ps" data-k="rk9" data-bg="#090D16" data-img="img/rk9-live.webp"><p class="e">Our work · RK9 North West</p><h3>Security that <em>looks the part.</em></h3><p class="l">RK9 North West provide security and enforcement across Manchester and the North West. Their new website launches soon.</p><ul><li>Designed from scratch around their brand</li><li>The out of hours number always in view</li><li>Quote requests one tap away on every page</li><li>A jobs page to help them recruit</li></ul><div class="a"><a class="btn" href="https://rk9-website.digitalhoneybee.workers.dev" target="_blank" rel="noopener">Preview the site ↗</a></div></div>
   <div class="ps" data-k="s-design" data-bee="u-design2" data-bw="0.86" data-icon="pen"><p class="e">What you get</p><h3>Designed <em>from scratch.</em></h3><p class="l">We never use templates. Your site starts with a blank page and your business.</p><ul><li>A look made to fit your brand</li><li>Pages planned around what your customers need to see</li><li>You see the design before anything is built</li><li>We shape it with you until it feels right</li></ul></div>
   <div class="ps" data-k="s-google" data-bee="u-svc-words" data-bw="0.82" data-icon="search"><p class="e">What you get</p><h3>Words written <em>for you.</em></h3><p class="l">Most people dread writing their own website. You tell us about your business and we write every page.</p><ul><li>A short chat about your business and your customers</li><li>Every page written in your voice</li><li>Clear headings so people find what they need fast</li><li>As much or as little back and forth as you need</li></ul></div>
   <div class="ps" data-k="s-phone" data-bee="u-svc-phone" data-bw="0.92" data-icon="phone"><p class="e">What you get</p><h3>Looks great <em>on phones.</em></h3><p class="l">Most people will visit your site on their phone, so that’s where we start.</p><ul><li>Easy to read without zooming in</li><li>Buttons big enough to tap</li><li>Pages that fit the screen, with no scrolling sideways</li><li>Your phone number one tap away for customers</li></ul></div>
@@ -1280,7 +1249,6 @@ footer.foot.yel .fl .flink{color:var(--cream)}
   /* The band slides as you scroll, and rests when you stop */
   var tk=document.querySelector('.tick');
   if(tk&&!RM){var tq=false;addEventListener('scroll',function(){if(tq)return;tq=true;requestAnimationFrame(function(){tq=false;var half=tk.scrollWidth/2;if(half>0)tk.style.transform='translateX('+(-((scrollY*.4)%half)).toFixed(1)+'px)';});},{passive:true});}
-  /* The Lyck hero video plays once each time it comes on screen */
   var hv=document.querySelector('.hv');if(hv)hv.addEventListener('playing',function(){hv.classList.add('on');});
   if(hv&&!RM&&'IntersectionObserver' in window){new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){hv.preload='auto';try{hv.currentTime=0;}catch(x){}var pr=hv.play();if(pr)pr.catch(function(){});}else hv.pause();});},{threshold:.3}).observe(hv);}
 
